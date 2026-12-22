@@ -1,0 +1,9 @@
+# Local Huawei training & lab guide PDFs (~460 MB, exceeds GitHub 100 MB limit)
+PDFs/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

@@ -1,0 +1,38 @@
+# Huawei eNSP Practical Labs
+
+HCIE-level Huawei Datacom practical lab portfolio built and verified in **eNSP** (AR-series routers running **VRP `V200R003C00`**).
+
+Each lab directory contains:
+- Complete eNSP `.topo` project, device `vrpcfg.zip` bundles, and exported `.cfg` files
+- Enhanced vector topology diagram (`topology.svg`) and original eNSP screenshot (`diagram.png`)
+- Structured lab writeup (`README.md`) covering design, key VRP configurations, troubleshooting log, verification commands, and exam traps
+
+## Completed Labs
+
+| Lab | Topic | Key Technologies | Writeup |
+|---|---|---|---|
+| **1.1** | Advanced IGP Features | Multi-Area OSPF, IS-IS (L1/L2), BFD for OSPF/IS-IS, OSPF IP FRR (LFA), ECMP Control, ABR Type-3 LSA Filtering | [1.1-adv-igp-features/README.md](./regional%20labs/1.1-adv-igp-features/README.md) |
+| **1.2** | Advanced BGP Features | LoopBack0 EBGP (MD5 + GTSM), IBGP Route Reflection, BGP Communities, AS-Path & Route-Policy Filtering, BGP ORF | [1.2-adv-bgp-features/README.md](./regional%20labs/1.2-adv-bgp-features/README.md) |
+
+## Repository Layout
+
+```text
+.
+├── .gitignore
+├── README.md
+└── regional labs/
+    ├── 1.1-adv-igp-features/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── 1.1-adv-igp-features.topo
+    │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    └── 1.2-adv-bgp-features/
+        ├── README.md
+        ├── topology.svg
+        ├── diagram.png
+        ├── 1.2-adv-bgp-features.topo
+        └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+```
+
+> **Note:** Official Huawei study guide PDFs are kept locally in `PDFs/` and excluded via `.gitignore`.

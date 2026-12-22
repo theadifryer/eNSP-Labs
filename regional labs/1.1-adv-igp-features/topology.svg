@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 590" width="1160" height="590" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="routerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="abrGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <g id="router-icon">
+      <ellipse cx="0" cy="14" rx="28" ry="10" fill="#0369a1"/>
+      <rect x="-28" y="-8" width="56" height="22" fill="url(#routerGrad)"/>
+      <ellipse cx="0" cy="-8" rx="28" ry="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.2"/>
+      <!-- Cross arrows on top -->
+      <path d="M-12,-11 L-4,-8 L-12,-5 M12,-11 L4,-8 L12,-5 M-4,-13 L0,-10 L4,-13 M-4,-3 L0,-6 L4,-3" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="9" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">R</text>
+    </g>
+    <g id="abr-icon">
+      <ellipse cx="0" cy="14" rx="28" ry="10" fill="#1e3a8a"/>
+      <rect x="-28" y="-8" width="56" height="22" fill="url(#abrGrad)"/>
+      <ellipse cx="0" cy="-8" rx="28" ry="10" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+      <path d="M-12,-11 L-4,-8 L-12,-5 M12,-11 L4,-8 L12,-5 M-4,-13 L0,-10 L4,-13 M-4,-3 L0,-6 L4,-3" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="9" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">R</text>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1160" height="590" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1160" height="58" rx="12" fill="#0f172a"/>
+  <rect x="0" y="42" width="1160" height="16" fill="#0f172a"/>
+  <text x="28" y="36" fill="#ffffff" font-size="19" font-weight="700">Lab 1.1 — Advanced IGP Features Topology</text>
+  <text x="1132" y="35" text-anchor="end" fill="#94a3b8" font-size="12.5">eNSP · Huawei AR (VRP V200R003C00) · OSPF / IS-IS / BFD / IP FRR</text>
+
+  <!-- Routing Domain Boxes -->
+  <!-- OSPF Area 0 -->
+  <rect x="34" y="82" width="446" height="414" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="48" y="94" width="132" height="26" rx="6" fill="#2563eb"/>
+  <text x="114" y="111" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">OSPF Area 0</text>
+
+  <!-- OSPF Area 1 -->
+  <rect x="492" y="82" width="290" height="414" rx="14" fill="#fef2f2" stroke="#ef4444" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="571" y="94" width="132" height="26" rx="6" fill="#dc2626"/>
+  <text x="637" y="111" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">OSPF Area 1</text>
+
+  <!-- IS-IS Area 49.0001 -->
+  <rect x="794" y="82" width="332" height="414" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="888" y="94" width="166" height="26" rx="6" fill="#16a34a"/>
+  <text x="971" y="111" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">IS-IS Area 49.0001</text>
+
+  <!-- Links -->
+  <!-- PE1 - P1 (10.0.0.4/30) -->
+  <line x1="120" y1="185" x2="455" y2="185" stroke="#1e40af" stroke-width="3"/>
+  <!-- PE1 - PE2 (10.0.0.0/30) -->
+  <line x1="120" y1="185" x2="120" y2="415" stroke="#1e40af" stroke-width="3"/>
+  <!-- PE2 - P2 (10.0.0.8/30) -->
+  <line x1="120" y1="415" x2="455" y2="415" stroke="#1e40af" stroke-width="3"/>
+  <!-- P1 - P2 (10.0.0.12/30) -->
+  <line x1="455" y1="185" x2="455" y2="415" stroke="#1e40af" stroke-width="3"/>
+  <!-- P1 - PE3 (10.0.0.16/30) -->
+  <line x1="455" y1="185" x2="775" y2="185" stroke="#b91c1c" stroke-width="3"/>
+  <!-- PE3 - PE4 (10.0.0.24/30) -->
+  <line x1="775" y1="185" x2="1045" y2="185" stroke="#15803d" stroke-width="3"/>
+
+  <!-- Subnet Pills on Links -->
+  <!-- PE1-P1 -->
+  <rect x="233" y="160" width="110" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="288" y="174" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="600">10.0.0.4/30</text>
+  <text x="166" y="177" fill="#334155" font-size="10.5" font-weight="600">GE0/0/1 (.5)</text>
+  <text x="355" y="177" fill="#334155" font-size="10.5" font-weight="600">GE0/0/1 (.6)</text>
+
+  <!-- PE1-PE2 -->
+  <rect x="52" y="288" width="102" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="103" y="302" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="600">10.0.0.0/30</text>
+  <text x="130" y="232" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.1)</text>
+  <text x="130" y="378" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.2)</text>
+
+  <!-- PE2-P2 -->
+  <rect x="233" y="390" width="110" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="288" y="404" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="600">10.0.0.8/30</text>
+  <text x="162" y="432" fill="#334155" font-size="10.5" font-weight="600">GE0/0/1 (.9)</text>
+  <text x="348" y="432" fill="#334155" font-size="10.5" font-weight="600">GE0/0/1 (.10)</text>
+  <!-- Cost 2 badge -->
+  <rect x="162" y="438" width="76" height="18" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="200" y="451" text-anchor="middle" fill="#92400e" font-size="10" font-weight="700">OSPF Cost 2</text>
+
+  <!-- P1-P2 -->
+  <rect x="340" y="288" width="106" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="393" y="302" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="600">10.0.0.12/30</text>
+  <text x="372" y="234" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.13)</text>
+  <text x="372" y="378" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.14)</text>
+
+  <!-- P1-PE3 -->
+  <rect x="572" y="160" width="110" height="20" rx="5" fill="#ffffff" stroke="#fca5a5" stroke-width="1"/>
+  <text x="627" y="174" text-anchor="middle" fill="#991b1b" font-size="11" font-weight="600">10.0.0.16/30</text>
+  <text x="496" y="203" fill="#334155" font-size="10.5" font-weight="600">GE0/0/2 (.17)</text>
+  <text x="667" y="203" fill="#334155" font-size="10.5" font-weight="600">GE0/0/1 (.18)</text>
+
+  <!-- PE3-PE4 -->
+  <rect x="860" y="160" width="110" height="20" rx="5" fill="#ffffff" stroke="#86efac" stroke-width="1"/>
+  <text x="915" y="174" text-anchor="middle" fill="#166534" font-size="11" font-weight="600">10.0.0.24/30</text>
+  <text x="814" y="203" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.25)</text>
+  <text x="945" y="203" fill="#334155" font-size="10.5" font-weight="600">GE0/0/0 (.26)</text>
+
+  <!-- BFD Indicators on all links -->
+  <rect x="255" y="191" width="66" height="17" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="288" y="203" text-anchor="middle" fill="#0369a1" font-size="9.5" font-weight="700">BFD 500ms</text>
+
+  <rect x="594" y="191" width="66" height="17" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="0.9"/>
+  <text x="627" y="203" text-anchor="middle" fill="#991b1b" font-size="9.5" font-weight="700">BFD 500ms</text>
+
+  <rect x="882" y="191" width="66" height="17" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="0.9"/>
+  <text x="915" y="203" text-anchor="middle" fill="#166534" font-size="9.5" font-weight="700">BFD 500ms</text>
+
+  <!-- Router Nodes -->
+  <!-- PE1 -->
+  <g transform="translate(120, 185)" filter="url(#shadow)">
+    <use href="#router-icon"/>
+    <text x="0" y="-26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE1</text>
+  </g>
+  <rect x="52" y="124" width="136" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="120" y="137" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">Lo0: 10.0.1.1/32</text>
+  <text x="120" y="150" text-anchor="middle" fill="#7c3aed" font-size="10" font-weight="700">Lo2: 10.2.16.16/32</text>
+
+  <!-- PE2 -->
+  <g transform="translate(120, 415)" filter="url(#shadow)">
+    <use href="#router-icon"/>
+    <text x="0" y="38" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE2</text>
+  </g>
+  <rect x="46" y="458" width="166" height="31" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="129" y="471" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">Lo0: 10.0.2.2/32</text>
+  <text x="129" y="484" text-anchor="middle" fill="#0369a1" font-size="10" font-weight="700">OSPF IP FRR (LFA) · MQC Test</text>
+
+  <!-- P1 (ABR) -->
+  <g transform="translate(455, 185)" filter="url(#shadow)">
+    <use href="#abr-icon"/>
+    <text x="0" y="-26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">P1 (ABR)</text>
+  </g>
+  <rect x="352" y="124" width="212" height="32" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="458" y="137" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">Lo0: 10.0.5.5/32 · Max LB = 1</text>
+  <text x="458" y="150" text-anchor="middle" fill="#b91c1c" font-size="10" font-weight="700">Area 1 Export Filter: Deny 10.3.3.0/24</text>
+
+  <!-- P2 -->
+  <g transform="translate(455, 415)" filter="url(#shadow)">
+    <use href="#router-icon"/>
+    <text x="0" y="38" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">P2</text>
+  </g>
+  <rect x="380" y="458" width="144" height="31" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="452" y="471" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">Lo0: 10.0.6.6/32</text>
+  <text x="452" y="484" text-anchor="middle" fill="#7c3aed" font-size="10" font-weight="700">Lo2: 10.2.16.16/32</text>
+
+  <!-- PE3 (OSPF + IS-IS L1/L2) -->
+  <g transform="translate(775, 185)" filter="url(#shadow)">
+    <use href="#abr-icon"/>
+    <text x="0" y="-26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE3 (L1/L2)</text>
+  </g>
+  <rect x="650" y="232" width="236" height="62" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="768" y="249" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="600">Lo0: 10.0.3.3/32 (OSPF Area 1)</text>
+  <text x="768" y="264" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">Lo3: 10.3.3.3/24 (OSPF broadcast)</text>
+  <text x="768" y="279" text-anchor="middle" fill="#15803d" font-size="10" font-weight="600">NET: 49.0001.0000.0000.0003.00</text>
+  <text x="768" y="291" text-anchor="middle" fill="#15803d" font-size="9.5" font-weight="700">default-route-advertise always L1-2</text>
+
+  <!-- PE4 (IS-IS L1) -->
+  <g transform="translate(1045, 185)" filter="url(#shadow)">
+    <use href="#router-icon"/>
+    <text x="0" y="-26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE4 (L1)</text>
+  </g>
+  <rect x="935" y="232" width="180" height="46" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="1025" y="249" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="600">Lo0: 10.0.4.4/32 (IS-IS 1)</text>
+  <text x="1025" y="264" text-anchor="middle" fill="#15803d" font-size="10" font-weight="600">NET: 49.0001.0000.0000.0004.00</text>
+  <text x="1025" y="275" text-anchor="middle" fill="#15803d" font-size="9.5" font-weight="700">is-level level-1</text>
+
+  <!-- Feature Summary Box inside bottom-right empty space -->
+  <rect x="520" y="328" width="584" height="148" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="540" y="352" fill="#0f172a" font-size="13" font-weight="700">Key Lab Mechanisms</text>
+  <line x1="540" y1="360" x2="1084" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="540" y="380" fill="#334155" font-size="11.5">• <tspan font-weight="700" fill="#0369a1">Fast Convergence:</tspan> BFD (500ms tx/rx) enabled on all OSPF &amp; IS-IS links + OSPF LFA FRR on PE2</text>
+  <text x="540" y="400" fill="#334155" font-size="11.5">• <tspan font-weight="700" fill="#7c3aed">ECMP &amp; FRR Target:</tspan> Shared 10.2.16.16/32 on PE1 &amp; P2; P1 limits ECMP via maximum load-balancing 1</text>
+  <text x="540" y="420" fill="#334155" font-size="11.5">• <tspan font-weight="700" fill="#b91c1c">Inter-Area Filter:</tspan> PE3 advertises Lo3 10.3.3.0/24 (broadcast); P1 blocks Type-3 LSA out of Area 1</text>
+  <text x="540" y="440" fill="#334155" font-size="11.5">• <tspan font-weight="700" fill="#15803d">IS-IS Default Route:</tspan> PE3 injects 0.0.0.0/0 unconditionally into Level-1-2 for Level-1 router PE4</text>
+  <text x="540" y="460" fill="#334155" font-size="11.5">• <tspan font-weight="700" fill="#92400e">Failure Simulation:</tspan> PE2 defines ACL 3000 (UDP 3784 + OSPF) + traffic policy bfd to test BFD+FRR</text>
+
+  <!-- Footer Legend -->
+  <rect x="34" y="514" width="1092" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="58" y1="542" x2="94" y2="542" stroke="#1e40af" stroke-width="3"/>
+  <text x="104" y="546" fill="#334155" font-size="11.5" font-weight="600">OSPF Area 0 + BFD</text>
+
+  <line x1="258" y1="542" x2="294" y2="542" stroke="#b91c1c" stroke-width="3"/>
+  <text x="304" y="546" fill="#334155" font-size="11.5" font-weight="600">OSPF Area 1 + BFD</text>
+
+  <line x1="458" y1="542" x2="494" y2="542" stroke="#15803d" stroke-width="3"/>
+  <text x="504" y="546" fill="#334155" font-size="11.5" font-weight="600">IS-IS 1 (49.0001) + BFD</text>
+
+  <rect x="688" y="532" width="16" height="16" rx="3" fill="#1d4ed8"/>
+  <text x="712" y="545" fill="#334155" font-size="11.5" font-weight="600">Border Router (ABR / L1-L2)</text>
+
+  <rect x="900" y="532" width="16" height="16" rx="3" fill="#0284c7"/>
+  <text x="924" y="545" fill="#334155" font-size="11.5" font-weight="600">Internal Router (AR VRP)</text>
+</svg>
