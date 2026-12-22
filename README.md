@@ -13,6 +13,7 @@ Each lab directory contains:
 |---|---|---|---|
 | **1.1** | Advanced IGP Features | Multi-Area OSPF, IS-IS (L1/L2), BFD for OSPF/IS-IS, OSPF IP FRR (LFA), ECMP Control, ABR Type-3 LSA Filtering | [1.1-adv-igp-features/README.md](./regional%20labs/1.1-adv-igp-features/README.md) |
 | **1.2** | Advanced BGP Features | LoopBack0 EBGP (MD5 + GTSM), IBGP Route Reflection, BGP Communities, AS-Path & Route-Policy Filtering, BGP ORF | [1.2-adv-bgp-features/README.md](./regional%20labs/1.2-adv-bgp-features/README.md) |
+| **2.1** | MPLS L3VPN (Hub-and-Spoke) | IS-IS L2 Underlay, MPLS LDP, MP-IBGP VPNv4 RR, Hub-and-Spoke Split VRFs (`vpna-in`/`vpna-out`), OSPF & EBGP PE-CE, `substitute-as` & `allow-as-loop`, Per-Instance Label | [2.1-MPLS-VPN/README.md](./regional%20labs/2.1-MPLS-VPN/README.md) |
 
 ## Repository Layout
 
@@ -27,11 +28,17 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── 1.1-adv-igp-features.topo
     │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
-    └── 1.2-adv-bgp-features/
+    ├── 1.2-adv-bgp-features/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── 1.2-adv-bgp-features.topo
+    │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    └── 2.1-MPLS-VPN/
         ├── README.md
         ├── topology.svg
         ├── diagram.png
-        ├── 1.2-adv-bgp-features.topo
+        ├── 2.1-MPLS-VPN.topo
         └── p1.cfg .. pe4.cfg (+ eNSP device folders)
 ```
 
