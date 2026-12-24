@@ -14,6 +14,7 @@ Each lab directory contains:
 | **1.1** | Advanced IGP Features | Multi-Area OSPF, IS-IS (L1/L2), BFD for OSPF/IS-IS, OSPF IP FRR (LFA), ECMP Control, ABR Type-3 LSA Filtering | [1.1-adv-igp-features/README.md](./regional%20labs/1.1-adv-igp-features/README.md) |
 | **1.2** | Advanced BGP Features | LoopBack0 EBGP (MD5 + GTSM), IBGP Route Reflection, BGP Communities, AS-Path & Route-Policy Filtering, BGP ORF | [1.2-adv-bgp-features/README.md](./regional%20labs/1.2-adv-bgp-features/README.md) |
 | **2.1** | MPLS L3VPN (Hub-and-Spoke) | IS-IS L2 Underlay, MPLS LDP, MP-IBGP VPNv4 RR, Hub-and-Spoke Split VRFs (`vpna-in`/`vpna-out`), OSPF & EBGP PE-CE, `substitute-as` & `allow-as-loop`, Per-Instance Label | [2.1-MPLS-VPN/README.md](./regional%20labs/2.1-MPLS-VPN/README.md) |
+| **Inter-AS Opt A** | Inter-AS MPLS L3VPN (Option A) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP VPNv4, Back-to-Back VRF (`vpna`), Independent RD/RT per AS (`1:1` / `2:2`), PE-CE & ASBR-ASBR EBGP | [inter-as-vpn-optA/README.md](./regional%20labs/inter-as-vpn-optA/README.md) |
 
 ## Repository Layout
 
@@ -34,12 +35,18 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── 1.2-adv-bgp-features.topo
     │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
-    └── 2.1-MPLS-VPN/
+    ├── 2.1-MPLS-VPN/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── 2.1-MPLS-VPN.topo
+    │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    └── inter-as-vpn-optA/
         ├── README.md
         ├── topology.svg
         ├── diagram.png
-        ├── 2.1-MPLS-VPN.topo
-        └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+        ├── inter-as-vpn-optA.topo
+        └── ce1.cfg .. ce2.cfg (+ eNSP device folders)
 ```
 
 > **Note:** Official Huawei study guide PDFs are kept locally in `PDFs/` and excluded via `.gitignore`.

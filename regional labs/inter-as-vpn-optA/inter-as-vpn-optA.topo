@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="9A0B4C22-946A-43df-8BF1-E36F65EE0F41" name="CE1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-4C-42-1D" com_port="2000" bootmode="0" cx="273.000000" cy="473.000000" edit_left="300" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="75A4363A-F4F8-4018-88A6-0E1678734932" name="PE1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-CD-1C-B2" com_port="2001" bootmode="0" cx="273.000000" cy="273.000000" edit_left="300" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="DDDF610E-2FEA-41c8-BEA1-FD0E748EFDA1" name="P1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-0E-02-6C" com_port="2002" bootmode="0" cx="373.000000" cy="173.000000" edit_left="400" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="2C0F03AC-AAC0-4b79-B1F9-D0DB838391B1" name="ASBR-PE1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-C0-52-BB" com_port="2003" bootmode="0" cx="573.000000" cy="173.000000" edit_left="600" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="67D752BA-FD9D-4f20-808D-ADF513D05FC8" name="ASBR-PE2" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-0C-16-8D" com_port="2004" bootmode="0" cx="773.000000" cy="173.000000" edit_left="800" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="24589116-A8BB-4b4e-98C1-640D458E2D6A" name="P2" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-26-65-1F" com_port="2005" bootmode="0" cx="973.000000" cy="173.000000" edit_left="1000" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="92C14C3E-B449-4d49-86D3-AA43277E636F" name="CE2" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-D5-15-66" com_port="2007" bootmode="0" cx="1073.000000" cy="473.000000" edit_left="1100" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="B341F07C-58FC-45c0-B96F-76A242F680D1" name="PE2" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-11-29-76" com_port="2006" bootmode="0" cx="1073.000000" cy="273.000000" edit_left="1100" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="9A0B4C22-946A-43df-8BF1-E36F65EE0F41" destDeviceID="75A4363A-F4F8-4018-88A6-0E1678734932">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="300.000000" srcBoundRect_Y="456.816223" srcOffset_X="8.000000" srcOffset_Y="6.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="300.000000" tarBoundRect_Y="343.183777" tarOffset_X="12.000000" tarOffset_Y="-21.000000" />
+        </line>
+        <line srcDeviceID="92C14C3E-B449-4d49-86D3-AA43277E636F" destDeviceID="B341F07C-58FC-45c0-B96F-76A242F680D1">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="1100.000000" srcBoundRect_Y="456.816223" srcOffset_X="10.000000" srcOffset_Y="9.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="1100.000000" tarBoundRect_Y="343.183777" tarOffset_X="12.000000" tarOffset_Y="-16.000000" />
+        </line>
+        <line srcDeviceID="2C0F03AC-AAC0-4b79-B1F9-D0DB838391B1" destDeviceID="67D752BA-FD9D-4f20-808D-ADF513D05FC8">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="643.183777" srcBoundRect_Y="200.000000" srcOffset_X="-19.000000" srcOffset_Y="-17.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="756.816223" tarBoundRect_Y="200.000000" tarOffset_X="-26.000000" tarOffset_Y="-14.000000" />
+        </line>
+        <line srcDeviceID="DDDF610E-2FEA-41c8-BEA1-FD0E748EFDA1" destDeviceID="2C0F03AC-AAC0-4b79-B1F9-D0DB838391B1">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="443.183777" srcBoundRect_Y="200.000000" srcOffset_X="-14.000000" srcOffset_Y="-15.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="556.816223" tarBoundRect_Y="200.000000" tarOffset_X="-26.000000" tarOffset_Y="-15.000000" />
+        </line>
+        <line srcDeviceID="67D752BA-FD9D-4f20-808D-ADF513D05FC8" destDeviceID="24589116-A8BB-4b4e-98C1-640D458E2D6A">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="843.183777" srcBoundRect_Y="200.000000" srcOffset_X="-19.000000" srcOffset_Y="-14.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="956.816223" tarBoundRect_Y="200.000000" tarOffset_X="-32.000000" tarOffset_Y="-15.000000" />
+        </line>
+        <line srcDeviceID="75A4363A-F4F8-4018-88A6-0E1678734932" destDeviceID="DDDF610E-2FEA-41c8-BEA1-FD0E748EFDA1">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="330.535522" srcBoundRect_Y="269.464478" srcOffset_X="-47.000000" srcOffset_Y="-10.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="369.464478" tarBoundRect_Y="230.535538" tarOffset_X="-38.000000" tarOffset_Y="-22.000000" />
+        </line>
+        <line srcDeviceID="24589116-A8BB-4b4e-98C1-640D458E2D6A" destDeviceID="B341F07C-58FC-45c0-B96F-76A242F680D1">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="1030.535522" srcBoundRect_Y="230.535538" srcOffset_X="-7.000000" srcOffset_Y="-20.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="1069.464478" tarBoundRect_Y="269.464478" tarOffset_X="8.000000" tarOffset_Y="-8.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips />
+</topo>
