@@ -16,7 +16,7 @@ Each lab directory contains:
 | **2.1** | MPLS L3VPN (Hub-and-Spoke) | IS-IS L2 Underlay, MPLS LDP, MP-IBGP VPNv4 RR, Hub-and-Spoke Split VRFs (`vpna-in`/`vpna-out`), OSPF & EBGP PE-CE, `substitute-as` & `allow-as-loop`, Per-Instance Label | [2.1-MPLS-VPN/README.md](./regional%20labs/2.1-MPLS-VPN/README.md) |
 | **Inter-AS Opt A** | Inter-AS MPLS L3VPN (Option A) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP VPNv4, Back-to-Back VRF (`vpna`), Independent RD/RT per AS (`1:1` / `2:2`), PE-CE & ASBR-ASBR EBGP | [inter-as-vpn-optA/README.md](./regional%20labs/inter-as-vpn-optA/README.md) |
 | **Inter-AS Opt B** | Inter-AS MPLS L3VPN (Option B) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP & MP-EBGP VPNv4, VRF-Free ASBR Label Swapping (`undo policy vpn-target`, `apply-label per-nexthop`), Matched RT (`1:1`) | [inter-as-vpn-optB/README.md](./regional%20labs/inter-as-vpn-optB/README.md) |
-| **Inter-AS Opt C** | Inter-AS MPLS L3VPN (Option C · Sol. 1) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), RFC 3107 BGP-LU (`label-route-capability`, `policy1`/`policy2`), Direct Multihop MP-EBGP VPNv4 (`PE1` ↔ `PE2`), 3-Label Stack | [inter-as-vpn-optC/README.md](./regional%20labs/inter-as-vpn-optC/README.md) |
+| **Inter-AS Opt C (Sol. 1)** | Inter-AS MPLS L3VPN (Option C · Sol. 1) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), RFC 3107 BGP-LU (`label-route-capability`, `policy1`/`policy2`), Direct Multihop MP-EBGP VPNv4 (`PE1` ↔ `PE2`), 3-Label Stack | [inter-as-vpn-optC-solution1/README.md](./regional%20labs/inter-as-vpn-optC-solution1/README.md) |
 
 ## Repository Layout
 
@@ -55,7 +55,7 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── inter-as-vpn-optB.topo
     │   └── ce1.cfg .. ce2.cfg (+ eNSP device folders)
-    └── inter-as-vpn-optC/
+    └── inter-as-vpn-optC-solution1/
         ├── README.md
         ├── topology.svg
         ├── diagram.png
