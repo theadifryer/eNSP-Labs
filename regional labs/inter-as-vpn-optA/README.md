@@ -6,14 +6,9 @@
 
 ## Topology
 
-![Inter-AS VPN Option A Topology](./topology.svg)
+![Inter-AS VPN Option A Topology](./diagram.png)
 
-<details>
-<summary>Original eNSP Screenshot (Reference)</summary>
-
-![eNSP Screenshot](./diagram.png)
-
-</details>
+*Vector source: [topology.svg](./topology.svg)*
 
 ## Addressing & Inter-AS VPN Architecture
 
