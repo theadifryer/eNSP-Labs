@@ -18,6 +18,7 @@ Each lab directory contains:
 | **Inter-AS Opt B** | Inter-AS MPLS L3VPN (Option B) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP & MP-EBGP VPNv4, VRF-Free ASBR Label Swapping (`undo policy vpn-target`, `apply-label per-nexthop`), Matched RT (`1:1`) | [inter-as-vpn-optB/README.md](./regional%20labs/inter-as-vpn-optB/README.md) |
 | **Inter-AS Opt C (Sol. 1)** | Inter-AS MPLS L3VPN (Option C · Sol. 1) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), RFC 3107 BGP-LU (`label-route-capability`, `policy1`/`policy2`), Direct Multihop MP-EBGP VPNv4 (`PE1` ↔ `PE2`), 3-Label Stack | [inter-as-vpn-optC-solution1/README.md](./regional%20labs/inter-as-vpn-optC-solution1/README.md) |
 | **Inter-AS Opt C (Sol. 2)** | Inter-AS MPLS L3VPN (Option C · Sol. 2) | Multi-AS OSPF + MPLS LDP, LDP-to-BGP-LU Stitching (`import-route bgp`, `lsp-trigger bgp-label-route`), Inter-AS VPNv4 RRs (`next-hop-invariable`), 2-Label Stack | [inter-as-vpn-optC-solution2/README.md](./regional%20labs/inter-as-vpn-optC-solution2/README.md) |
+| **BD-EVPN** | BD-Mode EVPN L2VPN (Active-Active) | NE40E + CE12800 (VRP 8), OSPF + MPLS LDP, BD-Mode EVPN (`BD 10`), E-Trunk (`force-master`) + Shared ESI Dual-Homing, Local-Remote MAC FRR, BGP EVPN Types 1–4 | [bd-evpn/README.md](./regional%20labs/bd-evpn/README.md) |
 
 ## Repository Layout
 
@@ -62,12 +63,18 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── inter-as-vpn-optC.topo
     │   └── ce1.cfg .. ce2.cfg (+ eNSP device folders)
-    └── inter-as-vpn-optC-solution2/
+    ├── inter-as-vpn-optC-solution2/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── inter-as-vpn-optC-solution2.topo
+    │   └── ce1.cfg .. rr2.cfg (+ eNSP device folders)
+    └── bd-evpn/
         ├── README.md
         ├── topology.svg
         ├── diagram.png
-        ├── inter-as-vpn-optC-solution2.topo
-        └── ce1.cfg .. rr2.cfg (+ eNSP device folders)
+        ├── bd-evpn.topo
+        └── ce1.cfg .. pe3.cfg (+ eNSP device folders)
 ```
 
 > **Note:** Official Huawei study guide PDFs are kept locally in `PDFs/` and excluded via `.gitignore`.
