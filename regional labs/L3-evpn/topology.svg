@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed"/>
+    </marker>
+    <!-- NE40E PE Router Icon -->
+    <g id="pe-icon">
+      <ellipse cx="0" cy="14" rx="28" ry="11" fill="#be123c"/>
+      <rect x="-28" y="-10" width="56" height="24" fill="#e11d48"/>
+      <ellipse cx="0" cy="-10" rx="28" ry="11" fill="#fb7185" stroke="#be123c" stroke-width="1"/>
+      <path d="M-12,-13 L-4,-10 L-12,-7 M12,-13 L4,-10 L12,-7 M-4,-15 L4,-5 M-4,-5 L4,-15" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="0" y="7" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700" letter-spacing="0.5">NE40E</text>
+    </g>
+    <!-- NE40E P Core Router Icon -->
+    <g id="p-icon">
+      <ellipse cx="0" cy="14" rx="28" ry="11" fill="#b45309"/>
+      <rect x="-28" y="-10" width="56" height="24" fill="#d97706"/>
+      <ellipse cx="0" cy="-10" rx="28" ry="11" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+      <path d="M-12,-13 L-4,-10 L-12,-7 M12,-13 L4,-10 L12,-7 M-4,-15 L4,-5 M-4,-5 L4,-15" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="0" y="7" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700" letter-spacing="0.5">NE40E</text>
+    </g>
+    <!-- S5700 L3 Switch Icon -->
+    <g id="sw-icon">
+      <rect x="-30" y="-13" width="60" height="26" rx="5" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+      <rect x="-30" y="-13" width="60" height="8" rx="4" fill="#38bdf8"/>
+      <path d="M-16,-1 L8,-1 M4,-5 L9,-1 L4,3 M16,6 L-8,6 M-4,2 L-9,6 L-4,10" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="60" fill="url(#headerGrad)"/>
+  <text x="28" y="36" fill="#ffffff" font-size="20" font-weight="700">EVPN L3VPN over MPLS — Type 5 IP Prefix Routing (BGP-Free Core)</text>
+  <text x="1252" y="36" text-anchor="end" fill="#94a3b8" font-size="12.5" font-weight="500">eNSP · NE40E (V800R011C00) &amp; S5700 · OSPF / MPLS LDP / BGP EVPN (Type 5)</text>
+
+  <!-- Site 1 (CE1) Box -->
+  <rect x="28" y="84" width="220" height="394" rx="14" fill="#eff6ff" fill-opacity="0.72" stroke="#3b82f6" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="44" y="96" width="188" height="26" rx="6" fill="#1d4ed8"/>
+  <text x="138" y="113" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">Site 1 (CE1) · 192.168.1.0/24</text>
+
+  <!-- MPLS / EVPN Backbone Box -->
+  <rect x="268" y="84" width="744" height="394" rx="14" fill="#fff1f2" fill-opacity="0.65" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="394" y="96" width="492" height="26" rx="6" fill="#be123c"/>
+  <text x="640" y="113" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">MPLS / EVPN Backbone · AS 100 · OSPF Area 0 + LDP (BGP-Free Core)</text>
+
+  <!-- Site 2 (CE2) Box -->
+  <rect x="1032" y="84" width="220" height="394" rx="14" fill="#f0fdf4" fill-opacity="0.72" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="1048" y="96" width="188" height="26" rx="6" fill="#15803d"/>
+  <text x="1142" y="113" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">Site 2 (CE2) · 192.168.2.0/24</text>
+
+  <!-- Physical Links (y = 260) -->
+  <!-- CE1 -> PE1 -->
+  <line x1="168" y1="260" x2="350" y2="260" stroke="#2563eb" stroke-width="3.2"/>
+  <!-- PE1 -> P1 -->
+  <line x1="406" y1="260" x2="612" y2="260" stroke="#be123c" stroke-width="3.2"/>
+  <!-- P1 -> PE2 -->
+  <line x1="668" y1="260" x2="874" y2="260" stroke="#be123c" stroke-width="3.2"/>
+  <!-- PE2 -> CE2 -->
+  <line x1="930" y1="260" x2="1112" y2="260" stroke="#15803d" stroke-width="3.2"/>
+
+  <!-- IBGP EVPN Overlay Arc (PE1 <-> PE2 bypassing P1) -->
+  <path d="M 392 228 Q 640 120 888 228" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="6 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+
+  <!-- IBGP EVPN Overlay Badge -->
+  <rect x="488" y="142" width="304" height="44" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="640" y="160" text-anchor="middle" fill="#6d28d9" font-size="10.5" font-weight="700">IBGP EVPN (AS 100 · l2vpn-family evpn)</text>
+  <text x="640" y="176" text-anchor="middle" fill="#4c1d95" font-size="9.3">Lo0 10.0.1.1 ↔ Lo0 10.0.3.3 · EVPN Type 5 (IP Prefix)</text>
+
+  <!-- Link Pills & Interface Labels -->
+  <!-- CE1 - PE1 -->
+  <rect x="190" y="220" width="136" height="22" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="258" y="235" text-anchor="middle" fill="#1d4ed8" font-size="9.5" font-weight="700">192.168.1.0/24 · vpna</text>
+  <text x="172" y="280" fill="#334155" font-size="9" font-weight="600">GE0/0/1 (.1)</text>
+  <text x="344" y="280" text-anchor="end" fill="#334155" font-size="9" font-weight="600">Eth1/0/1 (.254)</text>
+
+  <!-- PE1 - P1 -->
+  <rect x="444" y="220" width="130" height="22" rx="5" fill="#ffffff" stroke="#fda4af" stroke-width="1.1"/>
+  <text x="509" y="235" text-anchor="middle" fill="#9f1239" font-size="9.5" font-weight="700">10.0.0.0/30 · LDP</text>
+  <text x="412" y="280" fill="#334155" font-size="9" font-weight="600">Eth1/0/0 (.1)</text>
+  <text x="606" y="280" text-anchor="end" fill="#334155" font-size="9" font-weight="600">Eth1/0/0 (.2)</text>
+
+  <!-- P1 - PE2 -->
+  <rect x="706" y="220" width="130" height="22" rx="5" fill="#ffffff" stroke="#fda4af" stroke-width="1.1"/>
+  <text x="771" y="235" text-anchor="middle" fill="#9f1239" font-size="9.5" font-weight="700">10.0.0.4/30 · LDP</text>
+  <text x="674" y="280" fill="#334155" font-size="9" font-weight="600">Eth1/0/1 (.6)</text>
+  <text x="868" y="280" text-anchor="end" fill="#334155" font-size="9" font-weight="600">Eth1/0/0 (.5)</text>
+
+  <!-- PE2 - CE2 -->
+  <rect x="954" y="220" width="136" height="22" rx="5" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="1022" y="235" text-anchor="middle" fill="#15803d" font-size="9.5" font-weight="700">192.168.2.0/24 · vpna</text>
+  <text x="936" y="280" fill="#334155" font-size="9" font-weight="600">Eth1/0/1 (.254)</text>
+  <text x="1108" y="280" text-anchor="end" fill="#334155" font-size="9" font-weight="600">GE0/0/1 (.1)</text>
+
+  <!-- Devices & Info Cards -->
+  <!-- CE1 -->
+  <g transform="translate(138, 260)" filter="url(#shadow)">
+    <use href="#sw-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">CE1 (S5700)</text>
+  </g>
+  <rect x="44" y="330" width="188" height="126" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="54" y="348" fill="#1d4ed8" font-size="10" font-weight="700">CE1 · Customer Site 1</text>
+  <text x="54" y="364" fill="#0f172a" font-size="9.4" font-weight="700">Vlanif1: 192.168.1.1/24</text>
+  <text x="54" y="380" fill="#334155" font-size="9">GE0/0/1: Default VLAN 1</text>
+  <text x="54" y="396" fill="#334155" font-size="9">Static Default Route:</text>
+  <text x="54" y="411" fill="#059669" font-size="9" font-weight="700">0.0.0.0/0 → 192.168.1.254</text>
+  <text x="54" y="430" fill="#64748b" font-size="8.6">L3 routed via PE1 VRF vpna</text>
+  <text x="54" y="444" fill="#64748b" font-size="8.6">(Different subnet from CE2)</text>
+
+  <!-- PE1 -->
+  <g transform="translate(378, 260)" filter="url(#shadow)">
+    <use href="#pe-icon"/>
+    <text x="0" y="-27" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE1</text>
+  </g>
+  <rect x="284" y="330" width="214" height="126" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="294" y="348" fill="#be123c" font-size="10" font-weight="700">PE1 · EVPN L3VPN Edge (AS 100)</text>
+  <text x="294" y="364" fill="#0f172a" font-size="9.4" font-weight="700">Lo0 / RID / LSR-ID: 10.0.1.1/32</text>
+  <text x="294" y="380" fill="#334155" font-size="9">VRF vpna · RD 100:1 · RT 1:1 (evpn)</text>
+  <text x="294" y="395" fill="#6d28d9" font-size="9" font-weight="700">evpn mpls routing-enable</text>
+  <text x="294" y="410" fill="#334155" font-size="8.9">bgp vpna: import-route direct</text>
+  <text x="294" y="424" fill="#6d28d9" font-size="8.9" font-weight="700">advertise l2vpn evpn (Type 5)</text>
+  <text x="294" y="442" fill="#64748b" font-size="8.6">Eth1/0/1: 192.168.1.254/24 (vpna)</text>
+
+  <!-- P1 -->
+  <g transform="translate(640, 260)" filter="url(#shadow)">
+    <use href="#p-icon"/>
+    <text x="0" y="-27" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">P1</text>
+  </g>
+  <rect x="536" y="330" width="208" height="126" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.3"/>
+  <text x="546" y="348" fill="#b45309" font-size="10" font-weight="700">P1 · BGP-Free MPLS Core</text>
+  <text x="546" y="364" fill="#0f172a" font-size="9.4" font-weight="700">Lo0 / RID / LSR-ID: 10.0.2.2/32</text>
+  <text x="546" y="380" fill="#334155" font-size="9">OSPF Area 0 + MPLS LDP only</text>
+  <text x="546" y="396" fill="#b45309" font-size="9" font-weight="700">No BGP · No EVPN · No VRF</text>
+  <text x="546" y="412" fill="#334155" font-size="8.9">Switches purely on outer LDP label</text>
+  <text x="546" y="427" fill="#334155" font-size="8.9">Performs PHP (OutLabel = 3) to PEs</text>
+  <text x="546" y="443" fill="#64748b" font-size="8.6">Zero visibility into 192.168.x.0/24</text>
+
+  <!-- PE2 -->
+  <g transform="translate(902, 260)" filter="url(#shadow)">
+    <use href="#pe-icon"/>
+    <text x="0" y="-27" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">PE2</text>
+  </g>
+  <rect x="782" y="330" width="214" height="126" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="792" y="348" fill="#be123c" font-size="10" font-weight="700">PE2 · EVPN L3VPN Edge (AS 100)</text>
+  <text x="792" y="364" fill="#0f172a" font-size="9.4" font-weight="700">Lo0 / RID / LSR-ID: 10.0.3.3/32</text>
+  <text x="792" y="380" fill="#334155" font-size="9">VRF vpna · RD 200:1 · RT 1:1 (evpn)</text>
+  <text x="792" y="395" fill="#6d28d9" font-size="9" font-weight="700">evpn mpls routing-enable</text>
+  <text x="792" y="410" fill="#334155" font-size="8.9">bgp vpna: import-route direct</text>
+  <text x="792" y="424" fill="#6d28d9" font-size="8.9" font-weight="700">advertise l2vpn evpn (Type 5)</text>
+  <text x="792" y="442" fill="#64748b" font-size="8.6">Eth1/0/1: 192.168.2.254/24 (vpna)</text>
+
+  <!-- CE2 -->
+  <g transform="translate(1142, 260)" filter="url(#shadow)">
+    <use href="#sw-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">CE2 (S5700)</text>
+  </g>
+  <rect x="1048" y="330" width="188" height="126" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="1058" y="348" fill="#15803d" font-size="10" font-weight="700">CE2 · Customer Site 2</text>
+  <text x="1058" y="364" fill="#0f172a" font-size="9.4" font-weight="700">Vlanif1: 192.168.2.1/24</text>
+  <text x="1058" y="380" fill="#334155" font-size="9">GE0/0/1: Default VLAN 1</text>
+  <text x="1058" y="396" fill="#334155" font-size="9">Static Default Route:</text>
+  <text x="1058" y="411" fill="#059669" font-size="9" font-weight="700">0.0.0.0/0 → 192.168.2.254</text>
+  <text x="1058" y="430" fill="#64748b" font-size="8.6">L3 routed via PE2 VRF vpna</text>
+  <text x="1058" y="444" fill="#64748b" font-size="8.6">(Different subnet from CE1)</text>
+
+  <!-- Bottom Summary Panel: Control Plane & 2-Label Forwarding Walk -->
+  <rect x="28" y="498" width="1224" height="186" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="498" width="1224" height="28" rx="12" fill="#0f172a"/>
+  <rect x="28" y="514" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="517" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">EVPN L3VPN Control Plane (Type 5 IP Prefix) &amp; 2-Label MPLS Data-Plane Walk (CE1 → CE2)</text>
+
+  <!-- 4 Stage Cards -->
+  <rect x="44" y="540" width="286" height="128" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="56" y="558" fill="#6d28d9" font-size="10.5" font-weight="700">1. EVPN Type 5 Route Advertisement</text>
+  <text x="56" y="575" fill="#334155" font-size="9.2">• PE2 imports direct 192.168.2.0/24 into vpna</text>
+  <text x="56" y="590" fill="#334155" font-size="9.2">• advertise l2vpn evpn generates Type 5 route</text>
+  <text x="56" y="605" fill="#334155" font-size="9.2">• Attributes: RD 200:1, RT 1:1 (evpn), EVPN L3</text>
+  <text x="56" y="620" fill="#334155" font-size="9.2">  label, NextHop 10.0.3.3 → sent over IBGP</text>
+  <text x="56" y="637" fill="#334155" font-size="9.2">• PE1 imports via matching evpn RT 1:1</text>
+  <text x="56" y="655" fill="#6d28d9" font-size="8.7" font-weight="600">Verify: display bgp evpn all routing-table prefix-route</text>
+
+  <rect x="346" y="540" width="286" height="128" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="358" y="558" fill="#1d4ed8" font-size="10.5" font-weight="700">2. Ingress PE1 — Dual Label Push</text>
+  <text x="358" y="575" fill="#334155" font-size="9.2">• CE1 routes 192.168.2.1 → GW 192.168.1.254</text>
+  <text x="358" y="590" fill="#334155" font-size="9.2">• PE1 looks up 192.168.2.0/24 in VRF vpna</text>
+  <text x="358" y="605" fill="#334155" font-size="9.2">• Recurses NextHop 10.0.3.3 to LDP LSP</text>
+  <text x="358" y="620" fill="#334155" font-size="9.2">• Pushes 2 MPLS labels onto IPv4 packet:</text>
+  <rect x="358" y="630" width="262" height="24" rx="5" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+  <text x="489" y="646" text-anchor="middle" fill="#1e3a8a" font-size="9.2" font-weight="700">[ LDP (10.0.3.3) | EVPN L3 (PE2) | IPv4 ]</text>
+
+  <rect x="648" y="540" width="286" height="128" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="660" y="558" fill="#b45309" font-size="10.5" font-weight="700">3. Transit P1 — PHP (BGP-Free Core)</text>
+  <text x="660" y="575" fill="#334155" font-size="9.2">• P1 checks only outer LDP label (10.0.3.3/32)</text>
+  <text x="660" y="590" fill="#334155" font-size="9.2">• Penultimate Hop Popping (OutLabel = 3)</text>
+  <text x="660" y="605" fill="#334155" font-size="9.2">• Strips outer LDP label before sending to PE2</text>
+  <text x="660" y="620" fill="#334155" font-size="9.2">• Packet sent out Eth1/0/1 toward PE2:</text>
+  <rect x="660" y="630" width="262" height="24" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="791" y="646" text-anchor="middle" fill="#92400e" font-size="9.2" font-weight="700">[ EVPN L3 Label (PE2) | IPv4 Packet ]</text>
+
+  <rect x="950" y="540" width="286" height="128" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="962" y="558" fill="#15803d" font-size="10.5" font-weight="700">4. Egress PE2 — Pop &amp; VRF Delivery</text>
+  <text x="962" y="575" fill="#334155" font-size="9.2">• PE2 pops inner EVPN L3 label → maps to vpna</text>
+  <text x="962" y="590" fill="#334155" font-size="9.2">• Performs IPv4 FIB lookup in VRF vpna</text>
+  <text x="962" y="605" fill="#334155" font-size="9.2">• Forwards native IPv4 out Eth1/0/1 to CE2</text>
+  <text x="962" y="620" fill="#334155" font-size="9.2">• Return traffic mirrors via PE1's Type 5 route</text>
+  <text x="962" y="655" fill="#15803d" font-size="8.7" font-weight="600">Verify: display ip routing-table vpn-instance vpna</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="52" y1="723" x2="84" y2="723" stroke="#be123c" stroke-width="3.2"/>
+  <text x="92" y="727" fill="#334155" font-size="10.5" font-weight="600">OSPF Area 0 + MPLS LDP</text>
+
+  <line x1="258" y1="723" x2="290" y2="723" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <text x="298" y="727" fill="#334155" font-size="10.5" font-weight="600">IBGP EVPN (l2vpn-family evpn · Type 5)</text>
+
+  <line x1="544" y1="723" x2="576" y2="723" stroke="#2563eb" stroke-width="3.2"/>
+  <text x="584" y="727" fill="#334155" font-size="10.5" font-weight="600">Site 1 VRF Access</text>
+
+  <line x1="712" y1="723" x2="744" y2="723" stroke="#15803d" stroke-width="3.2"/>
+  <text x="752" y="727" fill="#334155" font-size="10.5" font-weight="600">Site 2 VRF Access</text>
+
+  <rect x="886" y="716" width="14" height="14" rx="3" fill="#e11d48"/>
+  <text x="906" y="727" fill="#334155" font-size="10.5" font-weight="600">PE (NE40E)</text>
+
+  <rect x="996" y="716" width="14" height="14" rx="3" fill="#d97706"/>
+  <text x="1016" y="727" fill="#334155" font-size="10.5" font-weight="600">P Core (BGP-Free)</text>
+
+  <rect x="1144" y="716" width="14" height="14" rx="3" fill="#0284c7"/>
+  <text x="1164" y="727" fill="#334155" font-size="10.5" font-weight="600">CE (S5700)</text>
+</svg>
