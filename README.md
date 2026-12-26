@@ -23,6 +23,7 @@ Each lab directory contains:
 | **L3-EVPN** | EVPN L3VPN over MPLS (Type 5) | NE40E + S5700, OSPF + MPLS LDP (BGP-Free Core), EVPN L3VPN (`evpn mpls routing-enable`), EVPN-Scoped RTs (`vpn-target ... evpn`), BGP EVPN Type 5 (`advertise l2vpn evpn`) | [L3-evpn/README.md](./regional%20labs/L3-evpn/README.md) |
 | **Dual-Stack OSPF** | Dual-Stack Multi-Area OSPF (v2 + v3) | 5 × AR + SW1 (VRP 5), Parallel OSPFv2 & OSPFv3 across Areas 1/0/2, Area 0 Broadcast MA DR/BDR Election, ABR Type-3 & OSPFv3 Types 1/2/3/8/9 LSAs | [DualStack-OSPF-basic-config/README.md](./regional%20labs/DualStack-OSPF-basic-config/README.md) |
 | **Dual-Stack IS-IS** | Dual-Stack IS-IS Multi-Topology (MT) | 4 × AR (VRP 5), IS-IS Level-2 (`Area 49.0001`), Multi-Topology (`ipv6 enable topology ipv6`, MT-ID 0 & 2), Independent IPv4/IPv6 SPF & Cost Steering (`isis cost` vs. `isis ipv6 cost`) | [DualStack-ISIS-basic-config/README.md](./regional%20labs/DualStack-ISIS-basic-config/README.md) |
+| **Dual-Stack BGP** | Dual-Stack EBGP (IPv4 + BGP4+ IPv6) | 2 × AR (VRP 5), Inter-AS EBGP (`AS 65001` ↔ `AS 65002`), Native IPv4 & IPv6 `ipv6-family unicast` Peering (`MP_REACH_NLRI`), `/32` & `/128` Loopback Exchange | [DualStack-BGP-basic-config/README.md](./regional%20labs/DualStack-BGP-basic-config/README.md) |
 
 ## Repository Layout
 
@@ -55,6 +56,12 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── 3.1-EVPN-L3VPNv4-over-MPLS.topo
     │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    ├── DualStack-BGP-basic-config/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── DualStack-BGP-basic-config.topo
+    │   └── r1.cfg .. r2.cfg (+ eNSP device folders)
     ├── DualStack-ISIS-basic-config/
     │   ├── README.md
     │   ├── topology.svg
