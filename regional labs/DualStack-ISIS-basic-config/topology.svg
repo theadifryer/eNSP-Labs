@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed"/>
+    </marker>
+    <!-- AR Standard Router Icon -->
+    <g id="ar-icon">
+      <ellipse cx="0" cy="13" rx="26" ry="10" fill="#0369a1"/>
+      <rect x="-26" y="-9" width="52" height="22" fill="#0284c7"/>
+      <ellipse cx="0" cy="-9" rx="26" ry="10" fill="#38bdf8" stroke="#0369a1" stroke-width="1"/>
+      <path d="M-11,-12 L-4,-9 L-11,-6 M11,-12 L4,-9 L11,-6 M-4,-13 L4,-5 M-4,-5 L4,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+    <!-- AR Policy/Steering Router Icon (R1) -->
+    <g id="r1-icon">
+      <ellipse cx="0" cy="13" rx="26" ry="10" fill="#6d28d9"/>
+      <rect x="-26" y="-9" width="52" height="22" fill="#7c3aed"/>
+      <ellipse cx="0" cy="-9" rx="26" ry="10" fill="#a78bfa" stroke="#6d28d9" stroke-width="1"/>
+      <path d="M-11,-12 L-4,-9 L-11,-6 M11,-12 L4,-9 L11,-6 M-4,-13 L4,-5 M-4,-5 L4,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="58" fill="url(#headerGrad)"/>
+  <text x="28" y="35" fill="#ffffff" font-size="19.5" font-weight="700">Dual-Stack IS-IS Multi-Topology (MT-ID 0 IPv4 &amp; MT-ID 2 IPv6)</text>
+  <text x="1252" y="35" text-anchor="end" fill="#94a3b8" font-size="12.2" font-weight="500">eNSP · 4 × AR (VRP V200R003C00) · IS-IS Level-2 · Area 49.0001 · Independent SPF</text>
+
+  <!-- IS-IS Area 49.0001 Container -->
+  <rect x="316" y="76" width="648" height="418" rx="14" fill="#eff6ff" fill-opacity="0.62" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="334" y="88" width="236" height="24" rx="5" fill="#1d4ed8"/>
+  <text x="452" y="104" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">IS-IS Area 49.0001 · Level-2 (MT)</text>
+
+  <!-- Physical Ring Links -->
+  <!-- R1 <-> R2 (Top) -->
+  <line x1="408" y1="168" x2="872" y2="168" stroke="#334155" stroke-width="3.2"/>
+  <!-- R1 <-> R3 (Left) -->
+  <line x1="408" y1="168" x2="408" y2="416" stroke="#334155" stroke-width="3.2"/>
+  <!-- R2 <-> R4 (Right) -->
+  <line x1="872" y1="168" x2="872" y2="416" stroke="#334155" stroke-width="3.2"/>
+  <!-- R3 <-> R4 (Bottom) -->
+  <line x1="408" y1="416" x2="872" y2="416" stroke="#334155" stroke-width="3.2"/>
+
+  <!-- Steered Forwarding Path Overlays (Inside Ring) -->
+  <!-- IPv4 Best Path: R1 -> R2 -> R4 (Blue Solid) -->
+  <path d="M 448 186 L 854 186 L 854 378" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrowBlue)"/>
+  <!-- IPv6 Best Path: R1 -> R3 -> R4 (Purple Dashed) -->
+  <path d="M 426 206 L 426 398 L 832 398" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#arrowPurple)"/>
+
+  <!-- Path Explanation Badges Inside Ring -->
+  <rect x="498" y="200" width="284" height="26" rx="6" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="640" y="217" text-anchor="middle" fill="#1e3a8a" font-size="9.5" font-weight="700">IPv4 (MT-ID 0): R1 → R2 → R4 (Cost 10 + 10 = 20)</text>
+
+  <rect x="498" y="362" width="284" height="26" rx="6" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="640" y="379" text-anchor="middle" fill="#4c1d95" font-size="9.5" font-weight="700">IPv6 (MT-ID 2): R1 → R3 → R4 (Cost 10 + 10 = 20)</text>
+
+  <!-- Link Pills & Interface Labels -->
+  <!-- Top Link R1-R2 -->
+  <rect x="556" y="114" width="168" height="38" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="640" y="129" text-anchor="middle" fill="#1d4ed8" font-size="9.4" font-weight="700">10.1.12.0/24 (.1 ↔ .2)</text>
+  <text x="640" y="144" text-anchor="middle" fill="#6d28d9" font-size="9.2" font-weight="700">2001:DB8:2345:12::/64</text>
+  <text x="444" y="159" fill="#334155" font-size="8.9" font-weight="600">GE0/0/1 (v4:10 / v6:40)</text>
+  <text x="836" y="159" text-anchor="end" fill="#334155" font-size="8.9" font-weight="600">GE0/0/1 (10)</text>
+
+  <!-- Bottom Link R3-R4 -->
+  <rect x="556" y="434" width="168" height="38" rx="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="640" y="449" text-anchor="middle" fill="#1d4ed8" font-size="9.4" font-weight="700">10.1.34.0/24 (.3 ↔ .4)</text>
+  <text x="640" y="464" text-anchor="middle" fill="#6d28d9" font-size="9.2" font-weight="700">2001:DB8:2345:34::/64</text>
+  <text x="444" y="434" fill="#334155" font-size="8.9" font-weight="600">GE0/0/1 (10)</text>
+  <text x="836" y="434" text-anchor="end" fill="#334155" font-size="8.9" font-weight="600">GE0/0/1 (10)</text>
+
+  <!-- Left Link R1-R3 -->
+  <rect x="442" y="274" width="162" height="38" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="523" y="289" text-anchor="middle" fill="#1d4ed8" font-size="9.2" font-weight="700">10.1.13.0/24 (.1 ↔ .3)</text>
+  <text x="523" y="304" text-anchor="middle" fill="#6d28d9" font-size="9" font-weight="700">2001:DB8:2345:13::/64</text>
+  <text x="398" y="220" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE0/0/2</text>
+  <text x="398" y="232" text-anchor="end" fill="#be123c" font-size="8.4" font-weight="700">(v4:40 / v6:10)</text>
+  <text x="398" y="382" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE0/0/2 (10)</text>
+
+  <!-- Right Link R2-R4 -->
+  <rect x="676" y="274" width="162" height="38" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="757" y="289" text-anchor="middle" fill="#1d4ed8" font-size="9.2" font-weight="700">10.1.24.0/24 (.2 ↔ .4)</text>
+  <text x="757" y="304" text-anchor="middle" fill="#6d28d9" font-size="9" font-weight="700">2001:DB8:2345:24::/64</text>
+  <text x="882" y="220" fill="#334155" font-size="8.7" font-weight="600">GE0/0/2 (10)</text>
+  <text x="882" y="382" fill="#334155" font-size="8.7" font-weight="600">GE0/0/2 (10)</text>
+
+  <!-- Router Nodes & External Info Cards -->
+  <!-- R1 -->
+  <g transform="translate(408, 168)" filter="url(#shadow)">
+    <use href="#r1-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R1</text>
+  </g>
+  <rect x="28" y="106" width="268" height="148" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="40" y="124" fill="#6d28d9" font-size="10.2" font-weight="700">R1 · Dual-Stack Traffic Steering Node</text>
+  <text x="40" y="140" fill="#0f172a" font-size="9.1" font-weight="700">NET: 49.0001.0000.0000.0001.00 (L2)</text>
+  <text x="40" y="155" fill="#334155" font-size="8.9">isis 1: ipv6 enable topology ipv6</text>
+  <text x="40" y="171" fill="#1d4ed8" font-size="8.9" font-weight="700">GE0/0/1 → R2 (.12.1 / :12::1):</text>
+  <text x="40" y="185" fill="#6d28d9" font-size="8.8" font-weight="700">  isis ipv6 cost 40 level-2  (IPv4 = 10)</text>
+  <text x="40" y="201" fill="#1d4ed8" font-size="8.9" font-weight="700">GE0/0/2 → R3 (.13.1 / :13::1):</text>
+  <text x="40" y="215" fill="#be123c" font-size="8.8" font-weight="700">  isis cost 40 level-2       (IPv6 = 10)</text>
+  <text x="40" y="236" fill="#475569" font-size="8.5">Forces IPv4 via R2 and IPv6 via R3</text>
+
+  <!-- R3 -->
+  <g transform="translate(408, 416)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R3</text>
+  </g>
+  <rect x="28" y="346" width="268" height="126" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="40" y="364" fill="#1d4ed8" font-size="10.2" font-weight="700">R3 · Lower Path Transit (IPv6 Preferred)</text>
+  <text x="40" y="380" fill="#0f172a" font-size="9.1" font-weight="700">NET: 49.0001.0000.0000.0003.00 (L2)</text>
+  <text x="40" y="395" fill="#334155" font-size="8.9">isis 1: ipv6 enable topology ipv6</text>
+  <text x="40" y="411" fill="#334155" font-size="8.9">GE0/0/2: 10.1.13.3/24 · :13::3/64</text>
+  <text x="40" y="426" fill="#334155" font-size="8.9">GE0/0/1: 10.1.34.3/24 · :34::3/64</text>
+  <text x="40" y="443" fill="#6d28d9" font-size="8.8" font-weight="700">Carries R1→R4 IPv6 traffic (MT-ID 2)</text>
+  <text x="40" y="458" fill="#64748b" font-size="8.5">Default IS-IS cost (10) on all interfaces</text>
+
+  <!-- R2 -->
+  <g transform="translate(872, 168)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R2</text>
+  </g>
+  <rect x="984" y="106" width="268" height="126" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="996" y="124" fill="#1d4ed8" font-size="10.2" font-weight="700">R2 · Upper Path Transit (IPv4 Preferred)</text>
+  <text x="996" y="140" fill="#0f172a" font-size="9.1" font-weight="700">NET: 49.0001.0000.0000.0002.00 (L2)</text>
+  <text x="996" y="155" fill="#334155" font-size="8.9">isis 1: ipv6 enable topology ipv6</text>
+  <text x="996" y="171" fill="#334155" font-size="8.9">GE0/0/1: 10.1.12.2/24 · :12::2/64</text>
+  <text x="996" y="186" fill="#334155" font-size="8.9">GE0/0/2: 10.1.24.2/24 · :24::2/64</text>
+  <text x="996" y="203" fill="#2563eb" font-size="8.8" font-weight="700">Carries R1→R4 IPv4 traffic (MT-ID 0)</text>
+  <text x="996" y="218" fill="#64748b" font-size="8.5">Default IS-IS cost (10) on all interfaces</text>
+
+  <!-- R4 -->
+  <g transform="translate(872, 416)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R4</text>
+  </g>
+  <rect x="984" y="346" width="268" height="126" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="996" y="364" fill="#15803d" font-size="10.2" font-weight="700">R4 · Dual-Stack Destination Node</text>
+  <text x="996" y="380" fill="#0f172a" font-size="9.1" font-weight="700">NET: 49.0001.0000.0000.0004.00 (L2)</text>
+  <text x="996" y="395" fill="#334155" font-size="8.9">isis 1: ipv6 enable topology ipv6</text>
+  <text x="996" y="411" fill="#334155" font-size="8.9">GE0/0/2: 10.1.24.4/24 · :24::4/64</text>
+  <text x="996" y="426" fill="#334155" font-size="8.9">GE0/0/1: 10.1.34.4/24 · :34::4/64</text>
+  <text x="996" y="443" fill="#059669" font-size="8.8" font-weight="700">Receives R1 IPv4 via R2 &amp; IPv6 via R3</text>
+  <text x="996" y="458" fill="#64748b" font-size="8.5">Default IS-IS cost (10) on all interfaces</text>
+
+  <!-- Bottom Summary Panel: IS-IS Multi-Topology (RFC 5120) Internals -->
+  <rect x="28" y="514" width="1224" height="174" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="514" width="1224" height="26" rx="12" fill="#0f172a"/>
+  <rect x="28" y="528" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="532" text-anchor="middle" fill="#ffffff" font-size="11.3" font-weight="700">IS-IS Multi-Topology (RFC 5120) Internals — Single-Topology vs. Independent IPv6 Topology</text>
+
+  <rect x="44" y="552" width="286" height="124" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="569" fill="#1d4ed8" font-size="10.2" font-weight="700">1. Why topology ipv6 (MT)?</text>
+  <text x="56" y="586" fill="#334155" font-size="9.1">• Standard mode (ST) runs ONE SPF tree</text>
+  <text x="56" y="600" fill="#334155" font-size="9.1">  shared by IPv4 and IPv6 (identical paths)</text>
+  <text x="56" y="615" fill="#334155" font-size="9.1">• ipv6 enable topology ipv6 creates two</text>
+  <text x="56" y="629" fill="#334155" font-size="9.1">  independent SPF trees: MT-ID 0 (IPv4)</text>
+  <text x="56" y="644" fill="#334155" font-size="9.1">  and MT-ID 2 (IPv6) with separate metrics</text>
+  <text x="56" y="664" fill="#1d4ed8" font-size="8.6" font-weight="600">Allows independent IPv4 &amp; IPv6 path engineering</text>
+
+  <rect x="346" y="552" width="286" height="124" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="358" y="569" fill="#6d28d9" font-size="10.2" font-weight="700">2. Key IS-IS MT TLVs</text>
+  <text x="358" y="586" fill="#334155" font-size="9.1">• TLV 229 (MT Capability): advertises</text>
+  <text x="358" y="600" fill="#334155" font-size="9.1">  MT-ID 0 &amp; MT-ID 2 in IIH and LSPs</text>
+  <text x="358" y="615" fill="#334155" font-size="9.1">• TLV 222 (MT-ISN): per-MT neighbor cost</text>
+  <text x="358" y="629" fill="#334155" font-size="9.1">  (carries isis ipv6 cost 40 on R1 GE0/0/1)</text>
+  <text x="358" y="644" fill="#334155" font-size="9.1">• TLV 237 (MT IPv6 Reachability): prefixes</text>
+  <text x="358" y="664" fill="#6d28d9" font-size="8.6" font-weight="600">Verify: display isis lsdb verbose (check MT-ISN/IPv6)</text>
+
+  <rect x="648" y="552" width="286" height="124" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="660" y="569" fill="#b45309" font-size="10.2" font-weight="700">3. Metric &amp; Cost-Style Note</text>
+  <text x="660" y="586" fill="#334155" font-size="9.1">• Default IS-IS cost-style is narrow (max 63)</text>
+  <text x="660" y="600" fill="#334155" font-size="9.1">• Cost 40 fits in narrow, while MT-ID 2 TLVs</text>
+  <text x="660" y="615" fill="#334155" font-size="9.1">  (222 / 237) natively use wide-style format</text>
+  <text x="660" y="629" fill="#334155" font-size="9.1">• Best practice: set cost-style wide when</text>
+  <text x="660" y="644" fill="#334155" font-size="9.1">  using costs &gt; 63 or MPLS TE / SR extensions</text>
+  <text x="660" y="664" fill="#b45309" font-size="8.6" font-weight="600">All peers must match topology mode (ST vs. MT)</text>
+
+  <rect x="950" y="552" width="286" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="962" y="569" fill="#15803d" font-size="10.2" font-weight="700">4. Forwarding Verification (R1→R4)</text>
+  <text x="962" y="586" fill="#334155" font-size="9.1">• R1 → 10.1.34.4 (IPv4): NH 10.1.12.2 (R2)</text>
+  <text x="962" y="600" fill="#334155" font-size="9.1">  via GE0/0/1 → R2 → R4 (total cost 20)</text>
+  <text x="962" y="615" fill="#334155" font-size="9.1">• R1 → :24::4 (IPv6): NH FE80:: (R3)</text>
+  <text x="962" y="629" fill="#334155" font-size="9.1">  via GE0/0/2 → R3 → R4 (total cost 20)</text>
+  <text x="962" y="644" fill="#334155" font-size="9.1">• Single adjacency carries BOTH IPv4 &amp; IPv6</text>
+  <text x="962" y="664" fill="#15803d" font-size="8.6" font-weight="600">Test: tracert 10.1.34.4 &amp; tracert ipv6 2001:DB8:2345:24::4</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="48" y1="723" x2="80" y2="723" stroke="#334155" stroke-width="3.2"/>
+  <text x="88" y="727" fill="#334155" font-size="10.3" font-weight="600">Dual-Stack IS-IS L2 Link</text>
+
+  <line x1="238" y1="723" x2="270" y2="723" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="278" y="727" fill="#334155" font-size="10.3" font-weight="600">IPv4 Best Path (MT-ID 0 · R1→R2→R4)</text>
+
+  <line x1="514" y1="723" x2="546" y2="723" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <text x="554" y="727" fill="#334155" font-size="10.3" font-weight="600">IPv6 Best Path (MT-ID 2 · R1→R3→R4)</text>
+
+  <rect x="796" y="716" width="14" height="14" rx="3" fill="#7c3aed"/>
+  <text x="816" y="727" fill="#334155" font-size="10.3" font-weight="600">Cost-Steering Node (R1)</text>
+
+  <rect x="978" y="716" width="14" height="14" rx="3" fill="#0284c7"/>
+  <text x="998" y="727" fill="#334155" font-size="10.3" font-weight="600">IS-IS Level-2 Router (R2–R4)</text>
+</svg>

@@ -22,6 +22,7 @@ Each lab directory contains:
 | **L2-EVPN** | BD-Mode EVPN L2VPN (Active-Active) | NE40E + CE12800 (VRP 8), OSPF + MPLS LDP, BD-Mode EVPN (`BD 10`), E-Trunk (`force-master`) + Shared ESI Dual-Homing, Local-Remote MAC FRR, BGP EVPN Types 1–4 | [L2-evpn/README.md](./regional%20labs/L2-evpn/README.md) |
 | **L3-EVPN** | EVPN L3VPN over MPLS (Type 5) | NE40E + S5700, OSPF + MPLS LDP (BGP-Free Core), EVPN L3VPN (`evpn mpls routing-enable`), EVPN-Scoped RTs (`vpn-target ... evpn`), BGP EVPN Type 5 (`advertise l2vpn evpn`) | [L3-evpn/README.md](./regional%20labs/L3-evpn/README.md) |
 | **Dual-Stack OSPF** | Dual-Stack Multi-Area OSPF (v2 + v3) | 5 × AR + SW1 (VRP 5), Parallel OSPFv2 & OSPFv3 across Areas 1/0/2, Area 0 Broadcast MA DR/BDR Election, ABR Type-3 & OSPFv3 Types 1/2/3/8/9 LSAs | [DualStack-OSPF-basic-config/README.md](./regional%20labs/DualStack-OSPF-basic-config/README.md) |
+| **Dual-Stack IS-IS** | Dual-Stack IS-IS Multi-Topology (MT) | 4 × AR (VRP 5), IS-IS Level-2 (`Area 49.0001`), Multi-Topology (`ipv6 enable topology ipv6`, MT-ID 0 & 2), Independent IPv4/IPv6 SPF & Cost Steering (`isis cost` vs. `isis ipv6 cost`) | [DualStack-ISIS-basic-config/README.md](./regional%20labs/DualStack-ISIS-basic-config/README.md) |
 
 ## Repository Layout
 
@@ -54,6 +55,12 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── 3.1-EVPN-L3VPNv4-over-MPLS.topo
     │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    ├── DualStack-ISIS-basic-config/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── DualStack-ISIS-basic-config.topo
+    │   └── r1.cfg .. r4.cfg (+ eNSP device folders)
     ├── DualStack-OSPF-basic-config/
     │   ├── README.md
     │   ├── topology.svg

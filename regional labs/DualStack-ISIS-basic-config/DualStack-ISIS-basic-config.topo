@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="3381BA20-3E21-4379-AC50-B6E81465FAD1" name="R1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-5C-4E-21" com_port="2000" bootmode="0" cx="473.000000" cy="173.000000" edit_left="500" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="430A294F-9840-4852-B25A-C9072828BAD5" name="R2" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-E0-11-BA" com_port="2001" bootmode="0" cx="773.000000" cy="173.000000" edit_left="800" edit_top="227">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="85DF6496-2A80-4a98-B591-78F5BB676789" name="R3" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-FF-2A-96" com_port="2002" bootmode="0" cx="473.000000" cy="473.000000" edit_left="500" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="C890C82F-262F-482c-9029-3A98E4E63E61" name="R4" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-5F-76-89" com_port="2003" bootmode="0" cx="773.000000" cy="473.000000" edit_left="800" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="3381BA20-3E21-4379-AC50-B6E81465FAD1" destDeviceID="430A294F-9840-4852-B25A-C9072828BAD5">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="543.183777" srcBoundRect_Y="200.000000" srcOffset_X="-19.000000" srcOffset_Y="-15.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="756.816223" tarBoundRect_Y="200.000000" tarOffset_X="-26.000000" tarOffset_Y="-14.000000" />
+        </line>
+        <line srcDeviceID="85DF6496-2A80-4a98-B591-78F5BB676789" destDeviceID="C890C82F-262F-482c-9029-3A98E4E63E61">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="543.183777" srcBoundRect_Y="500.000000" srcOffset_X="-17.000000" srcOffset_Y="-15.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="756.816223" tarBoundRect_Y="500.000000" tarOffset_X="-29.000000" tarOffset_Y="-14.000000" />
+        </line>
+        <line srcDeviceID="3381BA20-3E21-4379-AC50-B6E81465FAD1" destDeviceID="85DF6496-2A80-4a98-B591-78F5BB676789">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="500.000000" srcBoundRect_Y="243.183762" srcOffset_X="12.000000" srcOffset_Y="-11.000000" tarIndex="2" tarBoundRectIsMoved="1" tarBoundRect_X="500.000000" tarBoundRect_Y="456.816223" tarOffset_X="10.000000" tarOffset_Y="2.000000" />
+        </line>
+        <line srcDeviceID="430A294F-9840-4852-B25A-C9072828BAD5" destDeviceID="C890C82F-262F-482c-9029-3A98E4E63E61">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="800.000000" srcBoundRect_Y="243.183762" srcOffset_X="13.000000" srcOffset_Y="-7.000000" tarIndex="2" tarBoundRectIsMoved="1" tarBoundRect_X="800.000000" tarBoundRect_Y="456.816223" tarOffset_X="7.000000" tarOffset_Y="5.000000" />
+        </line>
+    </lines>
+    <shapes>
+        <shape type="1" filloption="0" color="16744448" upleftcorner="402,97" width="499" height="507" startpt="0,0" endpt="0,0" borderStyle="0" borderWidth="1" />
+    </shapes>
+    <txttips>
+        <txttip left="404" top="100" right="499" bottom="132" content="IS-IS&#x0D;&#x0A;Area 49.0001" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+    </txttips>
+</topo>
