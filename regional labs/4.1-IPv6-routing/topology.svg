@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803d"/>
+    </marker>
+    <!-- AR OSPFv3 / BGP Speaker Icon -->
+    <g id="ar-icon">
+      <ellipse cx="0" cy="13" rx="25" ry="10" fill="#0369a1"/>
+      <rect x="-25" y="-9" width="50" height="22" fill="#0284c7"/>
+      <ellipse cx="0" cy="-9" rx="25" ry="10" fill="#38bdf8" stroke="#0369a1" stroke-width="1"/>
+      <path d="M-10,-12 L-3,-9 L-10,-6 M10,-12 L3,-9 L10,-6 M-3,-13 L3,-5 M-3,-5 L3,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+    <!-- AR Redistribution Border Router Icon (PE2/PE4) -->
+    <g id="asbr-icon">
+      <ellipse cx="0" cy="13" rx="25" ry="10" fill="#be123c"/>
+      <rect x="-25" y="-9" width="50" height="22" fill="#e11d48"/>
+      <ellipse cx="0" cy="-9" rx="25" ry="10" fill="#fb7185" stroke="#be123c" stroke-width="1"/>
+      <path d="M-10,-12 L-3,-9 L-10,-6 M10,-12 L3,-9 L10,-6 M-3,-13 L3,-5 M-3,-5 L3,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+    <!-- AR RR Icon (P2) -->
+    <g id="rr-icon">
+      <ellipse cx="0" cy="14" rx="27" ry="11" fill="#6d28d9"/>
+      <rect x="-27" y="-10" width="54" height="24" fill="#7c3aed"/>
+      <ellipse cx="0" cy="-10" rx="27" ry="11" fill="#a78bfa" stroke="#6d28d9" stroke-width="1"/>
+      <path d="M-11,-13 L-4,-10 L-11,-7 M11,-13 L4,-10 L11,-7 M-4,-14 L4,-6 M-4,-6 L4,-14" stroke="#ffffff" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+      <text x="0" y="7" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+    <!-- AR HQ Icon (P1) -->
+    <g id="hq-icon">
+      <ellipse cx="0" cy="13" rx="25" ry="10" fill="#15803d"/>
+      <rect x="-25" y="-9" width="50" height="22" fill="#16a34a"/>
+      <ellipse cx="0" cy="-9" rx="25" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="1"/>
+      <path d="M-10,-12 L-3,-9 L-10,-6 M10,-12 L3,-9 L10,-6 M-3,-13 L3,-5 M-3,-5 L3,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="58" fill="url(#headerGrad)"/>
+  <text x="28" y="35" fill="#ffffff" font-size="18.2" font-weight="700">Lab 4.1 — Pure-IPv6 Multi-Protocol Routing (OSPFv3 + IPv6 IS-IS + BGP4+)</text>
+  <text x="1252" y="35" text-anchor="end" fill="#94a3b8" font-size="11.6" font-weight="500">eNSP · 6 × AR (VRP V200R003C00) · OSPFv3 Inst 1 / IS-IS MT / BGP4+ RR</text>
+
+  <!-- Zone 1: HQ (AS 65003) -->
+  <rect x="424" y="72" width="496" height="118" rx="12" fill="#f0fdf4" fill-opacity="0.80" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="438" y="82" width="166" height="24" rx="5" fill="#15803d"/>
+  <text x="521" y="98" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">HQ · AS 65003 (BGP4+)</text>
+
+  <!-- Zone 2: Backbone (AS 65100 IPv6 IS-IS) -->
+  <rect x="416" y="242" width="448" height="260" rx="12" fill="#fff1f2" fill-opacity="0.65" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="426" y="250" width="200" height="22" rx="5" fill="#be123c"/>
+  <text x="526" y="265" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">AS 65100 · IPv6 IS-IS L2 + RR</text>
+
+  <!-- Zone 3: Branch 1 (OSPFv3 Instance 1) -->
+  <rect x="28" y="274" width="388" height="228" rx="12" fill="#eff6ff" fill-opacity="0.72" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="42" y="284" width="194" height="22" rx="5" fill="#1d4ed8"/>
+  <text x="139" y="299" text-anchor="middle" fill="#ffffff" font-size="10.6" font-weight="700">Branch 1 · OSPFv3 Area 0 (Inst 1)</text>
+
+  <!-- Zone 4: Branch 2 (OSPFv3 Instance 1) -->
+  <rect x="864" y="274" width="388" height="228" rx="12" fill="#eff6ff" fill-opacity="0.72" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="1044" y="284" width="194" height="22" rx="5" fill="#1d4ed8"/>
+  <text x="1141" y="299" text-anchor="middle" fill="#ffffff" font-size="10.6" font-weight="700">Branch 2 · OSPFv3 Area 0 (Inst 1)</text>
+
+  <!-- Physical Links -->
+  <!-- P1 <-> P2 (Static + Multihop EBGP4+) -->
+  <line x1="640" y1="164" x2="640" y2="288" stroke="#15803d" stroke-width="3.2"/>
+  <!-- PE2 <-> P2 (IPv6 IS-IS P2P) -->
+  <line x1="416" y1="436" x2="640" y2="306" stroke="#be123c" stroke-width="3.2"/>
+  <!-- P2 <-> PE4 (IPv6 IS-IS P2P) -->
+  <line x1="640" y1="306" x2="864" y2="436" stroke="#be123c" stroke-width="3.2"/>
+  <!-- PE1 <-> PE2 (OSPFv3) -->
+  <line x1="116" y1="436" x2="416" y2="436" stroke="#2563eb" stroke-width="3.2"/>
+  <!-- PE4 <-> PE3 (OSPFv3) -->
+  <line x1="864" y1="436" x2="1164" y2="436" stroke="#2563eb" stroke-width="3.2"/>
+
+  <!-- IBGP4+ RR Overlay Arcs: PE1 <-> P2 <-> PE3 (bypassing BGP-free PE2 & PE4!) -->
+  <path d="M 134 456 Q 396 516 618 332" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+  <path d="M 1146 456 Q 884 516 662 332" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+
+  <!-- Link Pills & Interface Labels -->
+  <!-- P1 - P2 Link Pill -->
+  <rect x="424" y="198" width="200" height="38" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="524" y="213" text-anchor="middle" fill="#15803d" font-size="9.3" font-weight="700">2001::C/126 (::D ↔ ::E) · Static</text>
+  <text x="524" y="228" text-anchor="middle" fill="#6d28d9" font-size="9.1" font-weight="700">EBGP4+ Lo0 (::5:5 ↔ ::6:6 · max-hop)</text>
+  <text x="652" y="212" fill="#334155" font-size="9" font-weight="600">GE0/0/0 (::D)</text>
+  <text x="652" y="268" fill="#334155" font-size="9" font-weight="600">GE0/0/0 (::E)</text>
+
+  <!-- PE2 - P2 Pill -->
+  <rect x="428" y="308" width="142" height="22" rx="5" fill="#ffffff" stroke="#fda4af" stroke-width="1.1"/>
+  <text x="499" y="323" text-anchor="middle" fill="#9f1239" font-size="9.2" font-weight="700">2001::8/126 · IS-IS P2P</text>
+  <text x="614" y="352" text-anchor="end" fill="#334155" font-size="8.6" font-weight="600">GE0/0/1 (::A)</text>
+  <text x="434" y="408" fill="#334155" font-size="8.6" font-weight="600">GE0/0/1 (::9)</text>
+
+  <!-- P2 - PE4 Pill -->
+  <rect x="710" y="308" width="142" height="22" rx="5" fill="#ffffff" stroke="#fda4af" stroke-width="1.1"/>
+  <text x="781" y="323" text-anchor="middle" fill="#9f1239" font-size="9.2" font-weight="700">2001::14/126 · IS-IS P2P</text>
+  <text x="666" y="352" fill="#334155" font-size="8.6" font-weight="600">GE0/0/2 (::15)</text>
+  <text x="846" y="408" text-anchor="end" fill="#334155" font-size="8.6" font-weight="600">GE0/0/1 (::16)</text>
+
+  <!-- PE1 - PE2 Pill -->
+  <rect x="192" y="402" width="144" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="264" y="416" text-anchor="middle" fill="#1d4ed8" font-size="9.2" font-weight="700">2001::0/126 · OSPFv3</text>
+  <text x="148" y="431" fill="#334155" font-size="8.7" font-weight="600">GE0/0/0 (::1)</text>
+  <text x="382" y="431" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE0/0/0 (::2)</text>
+
+  <!-- PE4 - PE3 Pill -->
+  <rect x="944" y="402" width="144" height="20" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="1016" y="416" text-anchor="middle" fill="#1d4ed8" font-size="9.2" font-weight="700">2001::18/126 · OSPFv3</text>
+  <text x="898" y="431" fill="#334155" font-size="8.7" font-weight="600">GE0/0/0 (::1A)</text>
+  <text x="1132" y="431" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE0/0/0 (::19)</text>
+
+  <!-- Router Nodes & Info Cards -->
+  <!-- P1 (HQ) -->
+  <g transform="translate(640, 142)" filter="url(#shadow)">
+    <use href="#hq-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">P1</text>
+  </g>
+  <rect x="698" y="84" width="210" height="96" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="708" y="100" fill="#15803d" font-size="9.8" font-weight="700">P1 · HQ Edge (AS 65003 · RID 10.0.5.5)</text>
+  <text x="708" y="114" fill="#0f172a" font-size="9" font-weight="700">Lo0: 2001::5:5/128 (EBGP Source)</text>
+  <text x="708" y="128" fill="#15803d" font-size="9" font-weight="700">Lo1: 2001::1:5:5/128 (Advertised)</text>
+  <text x="708" y="142" fill="#334155" font-size="8.8">EBGP4+ peer 2001::6:6 (max-hop 255)</text>
+  <text x="708" y="156" fill="#334155" font-size="8.8">Static: 2001::6:6/128 → 2001::E</text>
+  <text x="708" y="170" fill="#64748b" font-size="8.5">Learns all AS 65100 prefixes from P2</text>
+
+  <!-- P2 (Core RR & ASBR) -->
+  <g transform="translate(640, 306)" filter="url(#shadow)">
+    <use href="#rr-icon"/>
+    <text x="0" y="-23" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">P2 (RR)</text>
+  </g>
+  <rect x="524" y="362" width="232" height="128" rx="7" fill="#ffffff" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="534" y="378" fill="#6d28d9" font-size="9.8" font-weight="700">P2 · Backbone RR &amp; ASBR (AS 65100)</text>
+  <text x="534" y="392" fill="#0f172a" font-size="9" font-weight="700">Lo0: 2001::6:6/128 · RID: 10.0.6.6</text>
+  <text x="534" y="407" fill="#be123c" font-size="8.8" font-weight="700">IS-IS L2 (MT): ipv6 import-route bgp</text>
+  <text x="534" y="420" fill="#334155" font-size="8.7">  Prevents blackhole on BGP-free PE2/PE4</text>
+  <text x="534" y="435" fill="#6d28d9" font-size="8.8" font-weight="700">BGP4+ (ipv6-family): import-route isis 1</text>
+  <text x="534" y="448" fill="#334155" font-size="8.7">  RR clients: PE1 (::1:1) &amp; PE3 (::3:3)</text>
+  <text x="534" y="461" fill="#334155" font-size="8.7">  next-hop-local for PE1 &amp; PE3</text>
+  <text x="534" y="476" fill="#15803d" font-size="8.6" font-weight="600">  EBGP peer 2001::5:5 (static via ::D)</text>
+
+  <!-- PE1 (Branch 1 BGP4+ Client) -->
+  <g transform="translate(116, 436)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">PE1</text>
+  </g>
+  <rect x="42" y="314" width="166" height="82" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="50" y="330" fill="#1d4ed8" font-size="9.5" font-weight="700">PE1 · Branch 1 (AS 65100)</text>
+  <text x="50" y="344" fill="#0f172a" font-size="9" font-weight="700">Lo0: 2001::1:1/128</text>
+  <text x="50" y="358" fill="#334155" font-size="8.7">RID (OSPFv3 &amp; BGP): 10.0.1.1</text>
+  <text x="50" y="372" fill="#334155" font-size="8.7">OSPFv3 Area 0 (instance 1)</text>
+  <text x="50" y="386" fill="#6d28d9" font-size="8.7" font-weight="700">IBGP4+ client → P2 (::6:6)</text>
+
+  <!-- PE2 (OSPFv3 <-> IS-IS Border) -->
+  <g transform="translate(416, 436)" filter="url(#shadow)">
+    <use href="#asbr-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">PE2</text>
+  </g>
+  <rect x="216" y="314" width="188" height="82" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="224" y="330" fill="#be123c" font-size="9.4" font-weight="700">PE2 · IGP Border (BGP-Free)</text>
+  <text x="224" y="344" fill="#0f172a" font-size="8.9" font-weight="700">Lo0: 2001::2:2/128 (OSPFv3)</text>
+  <text x="224" y="358" fill="#334155" font-size="8.6">NET: 49.0001.0002.0002.0002.00</text>
+  <text x="224" y="372" fill="#be123c" font-size="8.6" font-weight="700">Mutual Redist: OSPFv3 ↔ IS-IS</text>
+  <text x="224" y="386" fill="#64748b" font-size="8.4">No BGP · Translates Branch 1 ↔ Core</text>
+
+  <!-- PE4 (OSPFv3 <-> IS-IS Border) -->
+  <g transform="translate(864, 436)" filter="url(#shadow)">
+    <use href="#asbr-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">PE4</text>
+  </g>
+  <rect x="876" y="314" width="188" height="82" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="884" y="330" fill="#be123c" font-size="9.4" font-weight="700">PE4 · IGP Border (BGP-Free)</text>
+  <text x="884" y="344" fill="#0f172a" font-size="8.9" font-weight="700">Lo0: 2001::4:4/128 (OSPFv3)</text>
+  <text x="884" y="358" fill="#334155" font-size="8.6">NET: 49.0001.0004.0004.0004.00</text>
+  <text x="884" y="372" fill="#be123c" font-size="8.6" font-weight="700">Mutual Redist: OSPFv3 ↔ IS-IS</text>
+  <text x="884" y="386" fill="#64748b" font-size="8.4">No BGP · Translates Branch 2 ↔ Core</text>
+
+  <!-- PE3 (Branch 2 BGP4+ Client) -->
+  <g transform="translate(1164, 436)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="36" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">PE3</text>
+  </g>
+  <rect x="1072" y="314" width="166" height="82" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="1080" y="330" fill="#1d4ed8" font-size="9.5" font-weight="700">PE3 · Branch 2 (AS 65100)</text>
+  <text x="1080" y="344" fill="#0f172a" font-size="9" font-weight="700">Lo0: 2001::3:3/128</text>
+  <text x="1080" y="358" fill="#334155" font-size="8.7">RID (OSPFv3 &amp; BGP): 10.0.3.3</text>
+  <text x="1080" y="372" fill="#334155" font-size="8.7">OSPFv3 Area 0 (instance 1)</text>
+  <text x="1080" y="386" fill="#6d28d9" font-size="8.7" font-weight="700">IBGP4+ client → P2 (::6:6)</text>
+
+  <!-- Bottom Summary Panel: Pure-IPv6 Multi-Protocol Mechanics -->
+  <rect x="28" y="518" width="1224" height="170" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="518" width="1224" height="26" rx="12" fill="#0f172a"/>
+  <rect x="28" y="532" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="536" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="700">Pure-IPv6 Routing Architecture — OSPFv3 Instance 1, IPv6-Only IS-IS MT, Mutual Redistribution &amp; BGP4+</text>
+
+  <rect x="44" y="556" width="286" height="120" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="573" fill="#1d4ed8" font-size="10.2" font-weight="700">1. OSPFv3 Instance ID Isolation</text>
+  <text x="56" y="589" fill="#334155" font-size="9.1">• Both branches use ospfv3 1 area 0 instance 1</text>
+  <text x="56" y="603" fill="#334155" font-size="9.1">• Instance ID is carried in OSPFv3 header</text>
+  <text x="56" y="617" fill="#334155" font-size="9.1">  (mismatched instance IDs drop Hellos)</text>
+  <text x="56" y="631" fill="#334155" font-size="9.1">• Explicit 32-bit router-id (10.0.x.x) required</text>
+  <text x="56" y="645" fill="#334155" font-size="9.1">  because ZERO IPv4 addresses exist</text>
+  <text x="56" y="663" fill="#1d4ed8" font-size="8.6" font-weight="600">Verify: display ospfv3 peer &amp; display ospfv3 lsdb</text>
+
+  <rect x="346" y="556" width="286" height="120" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="358" y="573" fill="#be123c" font-size="10.2" font-weight="700">2. IPv6-Only IS-IS &amp; Redistribution</text>
+  <text x="358" y="589" fill="#334155" font-size="9.1">• Core links run ONLY isis ipv6 enable 1</text>
+  <text x="358" y="603" fill="#334155" font-size="9.1">  + isis circuit-type p2p (no DIS/Pseudonode)</text>
+  <text x="358" y="617" fill="#334155" font-size="9.1">• PE2 &amp; PE4 mutually import OSPFv3 ↔ IS-IS</text>
+  <text x="358" y="631" fill="#334155" font-size="9.1">• Gives PE1 (::1:1) &amp; PE3 (::3:3) reachability</text>
+  <text x="358" y="645" fill="#334155" font-size="9.1">  to P2 (::6:6) for IBGP4+ LoopBack0 peering</text>
+  <text x="358" y="663" fill="#be123c" font-size="8.6" font-weight="600">Verify: display isis peer &amp; display isis route ipv6</text>
+
+  <rect x="648" y="556" width="286" height="120" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="660" y="573" fill="#6d28d9" font-size="10.2" font-weight="700">3. BGP4+ RR &amp; Blackhole Fix</text>
+  <text x="660" y="589" fill="#334155" font-size="9.1">• P1↔P2: Multihop EBGP4+ (ebgp-max-hop 255)</text>
+  <text x="660" y="603" fill="#334155" font-size="9.1">• P2 reflects 2001::1:5:5/128 to PE1 &amp; PE3</text>
+  <text x="660" y="617" fill="#334155" font-size="9.1">  with next-hop-local (NH = 2001::6:6)</text>
+  <text x="660" y="631" fill="#be123c" font-size="9.1" font-weight="700">• P2 ipv6 import-route bgp into IS-IS</text>
+  <text x="660" y="645" fill="#334155" font-size="9.1">  prevents BGP-free blackhole on PE2 &amp; PE4!</text>
+  <text x="660" y="663" fill="#6d28d9" font-size="8.6" font-weight="600">Verify: display bgp ipv6 peer &amp; routing-table</text>
+
+  <rect x="950" y="556" width="286" height="120" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="962" y="573" fill="#15803d" font-size="10.2" font-weight="700">4. End-to-End Verification</text>
+  <text x="962" y="589" fill="#334155" font-size="9.1">• P1 learns all Branch 1 &amp; Branch 2 subnets</text>
+  <text x="962" y="603" fill="#334155" font-size="9.1">  via P2's bgp ipv6-family import-route isis 1</text>
+  <text x="962" y="617" fill="#334155" font-size="9.1">• Branch 1 (::1:1) ↔ HQ (::1:5:5) ↔ Branch 2</text>
+  <text x="962" y="631" fill="#334155" font-size="9.1">  (::3:3) all reachable with pure IPv6!</text>
+  <text x="962" y="645" fill="#334155" font-size="9.1">• Runs 100% on 6 × AR (zero NE40E needed)</text>
+  <text x="962" y="663" fill="#15803d" font-size="8.6" font-weight="600">Test: ping ipv6 -a 2001::1:5:5 2001::1:1 / 2001::3:3</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="48" y1="723" x2="78" y2="723" stroke="#2563eb" stroke-width="3.2"/>
+  <text x="86" y="727" fill="#334155" font-size="10.2" font-weight="600">OSPFv3 Area 0 (Inst 1)</text>
+
+  <line x1="226" y1="723" x2="256" y2="723" stroke="#be123c" stroke-width="3.2"/>
+  <text x="264" y="727" fill="#334155" font-size="10.2" font-weight="600">IPv6 IS-IS L2 (P2P)</text>
+
+  <line x1="392" y1="723" x2="422" y2="723" stroke="#15803d" stroke-width="3.2"/>
+  <text x="430" y="727" fill="#334155" font-size="10.2" font-weight="600">Static + EBGP4+ (HQ)</text>
+
+  <line x1="572" y1="723" x2="602" y2="723" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="610" y="727" fill="#334155" font-size="10.2" font-weight="600">IBGP4+ RR Overlay</text>
+
+  <rect x="742" y="716" width="14" height="14" rx="3" fill="#16a34a"/>
+  <text x="762" y="727" fill="#334155" font-size="10.2" font-weight="600">HQ (P1)</text>
+
+  <rect x="832" y="716" width="14" height="14" rx="3" fill="#7c3aed"/>
+  <text x="852" y="727" fill="#334155" font-size="10.2" font-weight="600">RR / ASBR (P2)</text>
+
+  <rect x="962" y="716" width="14" height="14" rx="3" fill="#e11d48"/>
+  <text x="982" y="727" fill="#334155" font-size="10.2" font-weight="600">IGP Border (PE2/PE4)</text>
+
+  <rect x="1124" y="716" width="14" height="14" rx="3" fill="#0284c7"/>
+  <text x="1144" y="727" fill="#334155" font-size="10.2" font-weight="600">Branch (PE1/PE3)</text>
+</svg>
