@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="5CD2BD3A-ACB5-4258-ABBF-E7C4D9EC0ADC" name="PE1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-AD-34-83" com_port="2004" bootmode="0" cx="173.000000" cy="473.000000" edit_left="200" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="4439578C-701E-4f50-B529-F00CD59B8913" name="PE2" poe="0" model="NE40E" settings="" system_mac="70-7B-E8-8A-4C-70" com_port="2000" bootmode="0" cx="477.500000" cy="468.000000" edit_left="500" edit_top="532">
+            <slot id="1">
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="0" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="1" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="2" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="3" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="4" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="5" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="6" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="7" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="8" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="9" />
+            </slot>
+        </dev>
+        <dev id="3ED03F8D-37D9-4f98-A077-A23B46A06B06" name="PE3" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-5A-2F-C7" com_port="2005" bootmode="0" cx="1173.000000" cy="473.000000" edit_left="1200" edit_top="527">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="F72E6616-C263-42a3-A06F-63B6F47D59AC" name="P2" poe="0" model="NE40E" settings="" system_mac="70-7B-E8-7C-0F-13" com_port="2001" bootmode="0" cx="677.500000" cy="268.000000" edit_left="700" edit_top="332">
+            <slot id="1">
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="0" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="1" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="2" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="3" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="4" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="5" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="6" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="7" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="8" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="9" />
+            </slot>
+        </dev>
+        <dev id="34D3AAC8-E9BA-490b-AAEB-47EB97D64A6C" name="P1" poe="0" model="AR2240" settings="" system_mac="00-E0-FC-31-2F-F8" com_port="2003" bootmode="0" cx="673.000000" cy="73.000000" edit_left="700" edit_top="127">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="B7427EA0-CA23-4ec9-954B-9D8E46198679" name="PE4" poe="0" model="NE40E" settings="" system_mac="70-7B-E8-0A-31-3F" com_port="2002" bootmode="0" cx="877.500000" cy="468.000000" edit_left="900" edit_top="532">
+            <slot id="1">
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="0" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="1" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="2" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="3" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="4" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="5" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="6" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="7" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="8" />
+                <interface category="Ethernet" type="Ethernet" slotIndex="1" cardIndex="0" interfaceIndex="9" />
+            </slot>
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="5CD2BD3A-ACB5-4258-ABBF-E7C4D9EC0ADC" destDeviceID="4439578C-701E-4f50-B529-F00CD59B8913">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="243.183762" srcBoundRect_Y="500.000000" srcOffset_X="-17.000000" srcOffset_Y="-14.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="456.167023" tarBoundRect_Y="500.000000" tarOffset_X="-50.000000" tarOffset_Y="-15.000000" />
+        </line>
+        <line srcDeviceID="34D3AAC8-E9BA-490b-AAEB-47EB97D64A6C" destDeviceID="F72E6616-C263-42a3-A06F-63B6F47D59AC">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="700.000000" srcBoundRect_Y="143.183762" srcOffset_X="11.000000" srcOffset_Y="-13.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="700.000000" tarBoundRect_Y="256.167023" tarOffset_X="6.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="B7427EA0-CA23-4ec9-954B-9D8E46198679" destDeviceID="3ED03F8D-37D9-4f98-A077-A23B46A06B06">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="943.832947" srcBoundRect_Y="500.000000" srcOffset_X="-22.000000" srcOffset_Y="-17.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="1156.816284" tarBoundRect_Y="500.000000" tarOffset_X="-27.000000" tarOffset_Y="-15.000000" />
+        </line>
+        <line srcDeviceID="4439578C-701E-4f50-B529-F00CD59B8913" destDeviceID="F72E6616-C263-42a3-A06F-63B6F47D59AC">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="530.994568" srcBoundRect_Y="469.005402" srcOffset_X="6.000000" srcOffset_Y="-3.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="669.005432" tarBoundRect_Y="330.994598" tarOffset_X="-74.000000" tarOffset_Y="-16.000000" />
+        </line>
+        <line srcDeviceID="F72E6616-C263-42a3-A06F-63B6F47D59AC" destDeviceID="B7427EA0-CA23-4ec9-954B-9D8E46198679">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="730.994568" srcBoundRect_Y="330.994598" srcOffset_X="-6.000000" srcOffset_Y="-19.000000" tarIndex="1" tarBoundRectIsMoved="1" tarBoundRect_X="869.005432" tarBoundRect_Y="469.005402" tarOffset_X="-73.000000" tarOffset_Y="1.000000" />
+        </line>
+    </lines>
+    <shapes>
+        <shape type="1" filloption="0" color="16711680" upleftcorner="101,401" width="400" height="199" startpt="0,0" endpt="0,0" borderStyle="0" borderWidth="1" />
+        <shape type="1" filloption="0" color="255" upleftcorner="502,300" width="397" height="301" startpt="0,0" endpt="0,0" borderStyle="0" borderWidth="1" />
+        <shape type="1" filloption="0" color="8388672" upleftcorner="901,401" width="399" height="200" startpt="0,0" endpt="0,0" borderStyle="0" borderWidth="1" />
+        <shape type="1" filloption="0" color="0" upleftcorner="599,-1" width="200" height="202" startpt="0,0" endpt="0,0" borderStyle="0" borderWidth="1" />
+    </shapes>
+    <txttips>
+        <txttip left="102" top="401" right="174" bottom="433" content="Branch 1&#x0D;&#x0A;OSPF" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="503" top="300" right="575" bottom="348" content="Backbone&#x0D;&#x0A;IS-IS&#x0D;&#x0A;AS 65100" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="903" top="403" right="975" bottom="435" content="Branch 2&#x0D;&#x0A;AS 65003" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="601" top="1" right="665" bottom="33" content="HQ&#x0D;&#x0A;AS 65003" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="691" top="346" right="710" bottom="363" content="RR" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="230" top="519" right="249" bottom="536" content=".1" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="455" top="515" right="474" bottom="532" content=".2" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="547" top="484" right="566" bottom="501" content=".9" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="841" top="500" right="868" bottom="517" content=".22" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="939" top="513" right="966" bottom="530" content=".26" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="1148" top="512" right="1175" bottom="529" content=".25" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="606" top="342" right="633" bottom="359" content=".10" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="765" top="338" right="792" bottom="355" content=".21" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="711" top="239" right="738" bottom="256" content=".14" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="714" top="152" right="741" bottom="169" content=".13" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="2" top="1" right="97" bottom="40" content="SUPERNET&#x0D;&#x0A;10.0.0.0/8" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+    </txttips>
+</topo>
