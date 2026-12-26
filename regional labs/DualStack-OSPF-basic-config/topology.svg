@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <!-- AR Internal Router Icon -->
+    <g id="ar-icon">
+      <ellipse cx="0" cy="13" rx="26" ry="10" fill="#0369a1"/>
+      <rect x="-26" y="-9" width="52" height="22" fill="#0284c7"/>
+      <ellipse cx="0" cy="-9" rx="26" ry="10" fill="#38bdf8" stroke="#0369a1" stroke-width="1"/>
+      <path d="M-11,-12 L-4,-9 L-11,-6 M11,-12 L4,-9 L11,-6 M-4,-13 L4,-5 M-4,-5 L4,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">AR</text>
+    </g>
+    <!-- AR ABR Router Icon -->
+    <g id="abr-icon">
+      <ellipse cx="0" cy="13" rx="26" ry="10" fill="#b45309"/>
+      <rect x="-26" y="-9" width="52" height="22" fill="#d97706"/>
+      <ellipse cx="0" cy="-9" rx="26" ry="10" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+      <path d="M-11,-12 L-4,-9 L-11,-6 M11,-12 L4,-9 L11,-6 M-4,-13 L4,-5 M-4,-5 L4,-13" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="700">ABR</text>
+    </g>
+    <!-- L2 Switch Icon -->
+    <g id="sw-icon">
+      <rect x="-26" y="-13" width="52" height="26" rx="5" fill="#475569" stroke="#334155" stroke-width="1.2"/>
+      <rect x="-26" y="-13" width="52" height="8" rx="4" fill="#94a3b8"/>
+      <path d="M-14,-1 L6,-1 M3,-4 L7,-1 L3,2 M14,6 L-6,6 M-3,3 L-7,6 L-3,9" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="58" fill="url(#headerGrad)"/>
+  <text x="28" y="35" fill="#ffffff" font-size="19.5" font-weight="700">Dual-Stack Multi-Area OSPF (OSPFv2 + OSPFv3)</text>
+  <text x="1252" y="35" text-anchor="end" fill="#94a3b8" font-size="12.2" font-weight="500">eNSP · 5 × AR (VRP V200R003C00) + SW1 · Areas 1 / 0 / 2 · IPv4 + IPv6</text>
+
+  <!-- Area 1 Box (Left Blue) -->
+  <rect x="28" y="128" width="402" height="364" rx="14" fill="#eff6ff" fill-opacity="0.72" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="44" y="140" width="142" height="24" rx="5" fill="#1d4ed8"/>
+  <text x="115" y="156" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">OSPF Area 1 (0.0.0.1)</text>
+
+  <!-- Area 0 Box (Center Amber) -->
+  <rect x="430" y="76" width="414" height="416" rx="14" fill="#fffbeb" fill-opacity="0.72" stroke="#d97706" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="536" y="88" width="202" height="24" rx="5" fill="#b45309"/>
+  <text x="637" y="104" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">OSPF Area 0 (Backbone · MA)</text>
+
+  <!-- Area 2 Box (Right Red) -->
+  <rect x="844" y="76" width="408" height="316" rx="14" fill="#fff1f2" fill-opacity="0.70" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="1094" y="88" width="142" height="24" rx="5" fill="#be123c"/>
+  <text x="1165" y="104" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">OSPF Area 2 (0.0.0.2)</text>
+
+  <!-- Physical Links -->
+  <!-- R1 <-> R2 (Area 1) -->
+  <line x1="126" y1="310" x2="430" y2="310" stroke="#2563eb" stroke-width="3.2"/>
+  <!-- R2 <-> SW1 (Area 0) -->
+  <line x1="430" y1="310" x2="660" y2="310" stroke="#d97706" stroke-width="3.2"/>
+  <!-- SW1 <-> R3 (Area 0) -->
+  <line x1="660" y1="310" x2="844" y2="196" stroke="#d97706" stroke-width="3.2"/>
+  <!-- SW1 <-> R4 (Area 0) -->
+  <line x1="660" y1="310" x2="808" y2="416" stroke="#d97706" stroke-width="3.2"/>
+  <!-- R3 <-> R5 (Area 2) -->
+  <line x1="844" y1="196" x2="1152" y2="196" stroke="#e11d48" stroke-width="3.2"/>
+
+  <!-- Link Pills & Interface Labels -->
+  <!-- R1 - R2 Subnet Pill -->
+  <rect x="190" y="256" width="174" height="38" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="277" y="271" text-anchor="middle" fill="#1d4ed8" font-size="9.5" font-weight="700">10.1.12.0/24 (.1 ↔ .2)</text>
+  <text x="277" y="286" text-anchor="middle" fill="#6d28d9" font-size="9.2" font-weight="700">2001:DB8:2345:12::/64</text>
+  <text x="158" y="328" fill="#334155" font-size="9" font-weight="600">GE0/0/1 (.1 / ::1)</text>
+  <text x="398" y="328" text-anchor="end" fill="#334155" font-size="9" font-weight="600">GE0/0/1 (.2 / ::2)</text>
+
+  <!-- Area 0 MA Subnet Pill -->
+  <rect x="466" y="136" width="214" height="44" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="573" y="152" text-anchor="middle" fill="#b45309" font-size="9.6" font-weight="700">Area 0 Broadcast Segment (via SW1)</text>
+  <text x="573" y="166" text-anchor="middle" fill="#0f172a" font-size="9.2" font-weight="700">10.1.23.0/24 · 2001:DB8:2345:23::/64</text>
+  <text x="573" y="176" text-anchor="middle" fill="#64748b" font-size="8.2">R2 (.2/::2) · R3 (.3/::3) · R4 (.4/::4) · DR/BDR Election</text>
+
+  <!-- R2 - SW1 Port Labels -->
+  <text x="464" y="302" fill="#334155" font-size="8.8" font-weight="600">GE0/0/0 (.2 / ::2)</text>
+  <text x="628" y="302" text-anchor="end" fill="#334155" font-size="8.8" font-weight="600">GE0/0/1</text>
+
+  <!-- SW1 - R3 Port Labels -->
+  <text x="676" y="270" fill="#334155" font-size="8.8" font-weight="600">GE0/0/2</text>
+  <text x="808" y="206" text-anchor="end" fill="#334155" font-size="8.8" font-weight="600">GE0/0/0 (.3 / ::3)</text>
+
+  <!-- SW1 - R4 Port Labels -->
+  <text x="676" y="364" fill="#334155" font-size="8.8" font-weight="600">GE0/0/3</text>
+  <text x="772" y="424" text-anchor="end" fill="#334155" font-size="8.8" font-weight="600">GE0/0/0 (.4 / ::4)</text>
+
+  <!-- R3 - R5 Subnet Pill -->
+  <rect x="912" y="142" width="174" height="38" rx="6" fill="#ffffff" stroke="#fda4af" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="999" y="157" text-anchor="middle" fill="#be123c" font-size="9.5" font-weight="700">10.1.35.0/24 (.3 ↔ .5)</text>
+  <text x="999" y="172" text-anchor="middle" fill="#6d28d9" font-size="9.2" font-weight="700">2001:DB8:2345:35::/64</text>
+  <text x="878" y="214" fill="#334155" font-size="9" font-weight="600">GE0/0/2 (.3 / ::3)</text>
+  <text x="1120" y="214" text-anchor="end" fill="#334155" font-size="9" font-weight="600">GE0/0/0 (.5 / ::5)</text>
+
+  <!-- Devices & Info Cards -->
+  <!-- R1 -->
+  <g transform="translate(126, 310)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R1</text>
+  </g>
+  <rect x="44" y="358" width="212" height="114" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="54" y="374" fill="#1d4ed8" font-size="10" font-weight="700">R1 · Area 1 Internal Router</text>
+  <text x="54" y="390" fill="#0f172a" font-size="9.2" font-weight="700">Lo0 / RID (v2 &amp; v3): 10.1.1.1/32</text>
+  <text x="54" y="405" fill="#334155" font-size="8.9">GE0/0/1: 10.1.12.1/24</text>
+  <text x="54" y="419" fill="#6d28d9" font-size="8.9" font-weight="600">GE0/0/1: 2001:DB8:2345:12::1/64</text>
+  <text x="54" y="435" fill="#334155" font-size="8.8">ospf 1 &amp; ospfv3 1 on GE0/0/1 (Area 1)</text>
+  <text x="54" y="450" fill="#059669" font-size="8.8" font-weight="700">Lo0 enabled in OSPFv2 Area 1</text>
+  <text x="54" y="463" fill="#64748b" font-size="8.4">ipv6 enabled globally + per-interface</text>
+
+  <!-- R2 (ABR) -->
+  <g transform="translate(430, 310)" filter="url(#shadow)">
+    <use href="#abr-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R2 (ABR)</text>
+  </g>
+  <rect x="446" y="358" width="214" height="114" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.3"/>
+  <text x="456" y="374" fill="#b45309" font-size="10" font-weight="700">R2 · ABR (Area 1 ↔ Area 0)</text>
+  <text x="456" y="390" fill="#0f172a" font-size="9.2" font-weight="700">Lo0 / RID (v2 &amp; v3): 10.1.2.2/32</text>
+  <text x="456" y="405" fill="#334155" font-size="8.9">GE0/0/1 (Area 1): .12.2 / :12::2</text>
+  <text x="456" y="419" fill="#334155" font-size="8.9">GE0/0/0 (Area 0): .23.2 / :23::2</text>
+  <text x="456" y="435" fill="#b45309" font-size="8.8" font-weight="700">Generates Type-3 Summary LSAs</text>
+  <text x="456" y="450" fill="#6d28d9" font-size="8.8" font-weight="600">&amp; OSPFv3 Inter-Area-Prefix LSAs</text>
+  <text x="456" y="463" fill="#64748b" font-size="8.4">Bridges Area 1 and Backbone Area 0</text>
+
+  <!-- SW1 -->
+  <g transform="translate(660, 310)" filter="url(#shadow)">
+    <use href="#sw-icon"/>
+    <text x="0" y="30" text-anchor="middle" fill="#334155" font-size="12.5" font-weight="700">SW1</text>
+  </g>
+
+  <!-- R3 (ABR) -->
+  <g transform="translate(844, 196)" filter="url(#shadow)">
+    <use href="#abr-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R3 (ABR)</text>
+  </g>
+  <rect x="862" y="246" width="212" height="118" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="872" y="262" fill="#be123c" font-size="10" font-weight="700">R3 · ABR (Area 0 ↔ Area 2)</text>
+  <text x="872" y="278" fill="#0f172a" font-size="9.2" font-weight="700">Lo0 / RID (v2 &amp; v3): 10.1.3.3/32</text>
+  <text x="872" y="293" fill="#334155" font-size="8.9">GE0/0/0 (Area 0): .23.3 / :23::3</text>
+  <text x="872" y="307" fill="#334155" font-size="8.9">GE0/0/2 (Area 2): .35.3 / :35::3</text>
+  <text x="872" y="323" fill="#be123c" font-size="8.8" font-weight="700">Generates Type-3 Summary LSAs</text>
+  <text x="872" y="338" fill="#6d28d9" font-size="8.8" font-weight="600">&amp; OSPFv3 Inter-Area-Prefix LSAs</text>
+  <text x="872" y="352" fill="#64748b" font-size="8.4">Bridges Backbone Area 0 and Area 2</text>
+
+  <!-- R4 -->
+  <g transform="translate(808, 416)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="35" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R4</text>
+  </g>
+  <rect x="862" y="400" width="232" height="92" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="872" y="416" fill="#b45309" font-size="10" font-weight="700">R4 · Area 0 Backbone Router</text>
+  <text x="872" y="432" fill="#0f172a" font-size="9.2" font-weight="700">Lo0 / RID (v2 &amp; v3): 10.1.4.4/32</text>
+  <text x="872" y="447" fill="#334155" font-size="8.9">GE0/0/0: 10.1.23.4/24</text>
+  <text x="872" y="461" fill="#6d28d9" font-size="8.9" font-weight="600">GE0/0/0: 2001:DB8:2345:23::4/64</text>
+  <text x="872" y="477" fill="#059669" font-size="8.7" font-weight="700">Highest RID in Area 0 → Default DR</text>
+
+  <!-- R5 -->
+  <g transform="translate(1152, 196)" filter="url(#shadow)">
+    <use href="#ar-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">R5</text>
+  </g>
+  <rect x="1086" y="246" width="152" height="118" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="1095" y="262" fill="#be123c" font-size="9.8" font-weight="700">R5 · Area 2 Router</text>
+  <text x="1095" y="278" fill="#0f172a" font-size="9" font-weight="700">Lo0 / RID: 10.1.5.5/32</text>
+  <text x="1095" y="294" fill="#334155" font-size="8.7">GE0/0/0 (Area 2):</text>
+  <text x="1095" y="308" fill="#334155" font-size="8.7">10.1.35.5/24</text>
+  <text x="1095" y="322" fill="#6d28d9" font-size="8.6" font-weight="600">2001:DB8:2345:</text>
+  <text x="1095" y="335" fill="#6d28d9" font-size="8.6" font-weight="600">35::5/64</text>
+  <text x="1095" y="352" fill="#64748b" font-size="8.3">OSPFv2 + OSPFv3 Area 2</text>
+
+  <!-- Bottom Summary Panel: OSPFv2 vs. OSPFv3 Mechanics & LSA Architecture -->
+  <rect x="28" y="514" width="1224" height="174" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="514" width="1224" height="26" rx="12" fill="#0f172a"/>
+  <rect x="28" y="528" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="532" text-anchor="middle" fill="#ffffff" font-size="11.3" font-weight="700">Dual-Stack OSPF Architecture — Key Differences Between OSPFv2 (IPv4) &amp; OSPFv3 (IPv6)</text>
+
+  <rect x="44" y="552" width="286" height="124" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="569" fill="#1d4ed8" font-size="10.2" font-weight="700">1. Per-Link vs. Per-Subnet</text>
+  <text x="56" y="586" fill="#334155" font-size="9.1">• OSPFv2 binds via network or ospf enable</text>
+  <text x="56" y="600" fill="#334155" font-size="9.1">  and verifies matching IPv4 subnet masks</text>
+  <text x="56" y="615" fill="#334155" font-size="9.1">• OSPFv3 runs per-link using FE80::/10</text>
+  <text x="56" y="629" fill="#334155" font-size="9.1">  link-local addresses (FF02::5 / FF02::6)</text>
+  <text x="56" y="644" fill="#334155" font-size="9.1">• Always enabled on interface: ospfv3 1 area</text>
+  <text x="56" y="664" fill="#1d4ed8" font-size="8.6" font-weight="600">VRP 5 AR requires global ipv6 + interface ipv6 enable</text>
+
+  <rect x="346" y="552" width="286" height="124" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="358" y="569" fill="#6d28d9" font-size="10.2" font-weight="700">2. Topology vs. Prefix LSAs (v3)</text>
+  <text x="358" y="586" fill="#334155" font-size="9.1">• Type 1 (Router) &amp; Type 2 (Network) LSAs</text>
+  <text x="358" y="600" fill="#334155" font-size="9.1">  carry topology ONLY (zero IPv6 prefixes)</text>
+  <text x="358" y="615" fill="#334155" font-size="9.1">• Type 8 (Link-LSA): link-local scope, shares</text>
+  <text x="358" y="629" fill="#334155" font-size="9.1">  FE80:: next-hop + prefixes on that link</text>
+  <text x="358" y="644" fill="#334155" font-size="9.1">• Type 9 (Intra-Area-Prefix): area prefixes</text>
+  <text x="358" y="664" fill="#6d28d9" font-size="8.6" font-weight="600">Verify: display ospfv3 lsdb (Router/Link/Intra-Prefix)</text>
+
+  <rect x="648" y="552" width="286" height="124" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="660" y="569" fill="#b45309" font-size="10.2" font-weight="700">3. ABR Inter-Area Flooding</text>
+  <text x="660" y="586" fill="#334155" font-size="9.1">• R2 (Area 1↔0) &amp; R3 (Area 0↔2) are ABRs</text>
+  <text x="660" y="600" fill="#334155" font-size="9.1">• OSPFv2: Type-3 Network Summary LSAs</text>
+  <text x="660" y="615" fill="#334155" font-size="9.1">• OSPFv3: Type-3 Inter-Area-Prefix LSAs</text>
+  <text x="660" y="629" fill="#334155" font-size="9.1">• R1 learns :23::/64 &amp; :35::/64 via R2 ABR</text>
+  <text x="660" y="644" fill="#334155" font-size="9.1">• R5 learns :23::/64 &amp; :12::/64 via R3 ABR</text>
+  <text x="660" y="664" fill="#b45309" font-size="8.6" font-weight="600">Verify: display ospfv3 routing &amp; display ipv6 routing-table</text>
+
+  <rect x="950" y="552" width="286" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="962" y="569" fill="#15803d" font-size="10.2" font-weight="700">4. Router-ID &amp; Broadcast DR/BDR</text>
+  <text x="962" y="586" fill="#334155" font-size="9.1">• OSPFv3 MUST have a 32-bit Router-ID</text>
+  <text x="962" y="600" fill="#334155" font-size="9.1">  (10.1.x.x); won't start without one</text>
+  <text x="962" y="615" fill="#334155" font-size="9.1">• Area 0 SW1 segment elects DR/BDR</text>
+  <text x="962" y="629" fill="#334155" font-size="9.1">  independently for OSPFv2 &amp; OSPFv3</text>
+  <text x="962" y="644" fill="#334155" font-size="9.1">• Independent SPF trees, shared topology</text>
+  <text x="962" y="664" fill="#15803d" font-size="8.6" font-weight="600">Test: ping 10.1.35.5 &amp; ping ipv6 2001:DB8:2345:35::5</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="50" y1="723" x2="82" y2="723" stroke="#2563eb" stroke-width="3.2"/>
+  <text x="90" y="727" fill="#334155" font-size="10.4" font-weight="600">Area 1 Link (Dual-Stack)</text>
+
+  <line x1="242" y1="723" x2="274" y2="723" stroke="#d97706" stroke-width="3.2"/>
+  <text x="282" y="727" fill="#334155" font-size="10.4" font-weight="600">Area 0 Backbone (Broadcast MA)</text>
+
+  <line x1="478" y1="723" x2="510" y2="723" stroke="#e11d48" stroke-width="3.2"/>
+  <text x="518" y="727" fill="#334155" font-size="10.4" font-weight="600">Area 2 Link (Dual-Stack)</text>
+
+  <rect x="684" y="716" width="14" height="14" rx="3" fill="#0284c7"/>
+  <text x="704" y="727" fill="#334155" font-size="10.4" font-weight="600">Internal Router (AR)</text>
+
+  <rect x="854" y="716" width="14" height="14" rx="3" fill="#d97706"/>
+  <text x="874" y="727" fill="#334155" font-size="10.4" font-weight="600">ABR (R2 / R3)</text>
+
+  <rect x="984" y="716" width="14" height="14" rx="3" fill="#475569"/>
+  <text x="1004" y="727" fill="#334155" font-size="10.4" font-weight="600">L2 Switch (SW1 · Area 0 MA)</text>
+</svg>

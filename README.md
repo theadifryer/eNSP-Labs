@@ -21,6 +21,7 @@ Each lab directory contains:
 | **Inter-AS Opt C (Sol. 2)** | Inter-AS MPLS L3VPN (Option C · Sol. 2) | Multi-AS OSPF + MPLS LDP, LDP-to-BGP-LU Stitching (`import-route bgp`, `lsp-trigger bgp-label-route`), Inter-AS VPNv4 RRs (`next-hop-invariable`), 2-Label Stack | [inter-as-vpn-optC-solution2/README.md](./regional%20labs/inter-as-vpn-optC-solution2/README.md) |
 | **L2-EVPN** | BD-Mode EVPN L2VPN (Active-Active) | NE40E + CE12800 (VRP 8), OSPF + MPLS LDP, BD-Mode EVPN (`BD 10`), E-Trunk (`force-master`) + Shared ESI Dual-Homing, Local-Remote MAC FRR, BGP EVPN Types 1–4 | [L2-evpn/README.md](./regional%20labs/L2-evpn/README.md) |
 | **L3-EVPN** | EVPN L3VPN over MPLS (Type 5) | NE40E + S5700, OSPF + MPLS LDP (BGP-Free Core), EVPN L3VPN (`evpn mpls routing-enable`), EVPN-Scoped RTs (`vpn-target ... evpn`), BGP EVPN Type 5 (`advertise l2vpn evpn`) | [L3-evpn/README.md](./regional%20labs/L3-evpn/README.md) |
+| **Dual-Stack OSPF** | Dual-Stack Multi-Area OSPF (v2 + v3) | 5 × AR + SW1 (VRP 5), Parallel OSPFv2 & OSPFv3 across Areas 1/0/2, Area 0 Broadcast MA DR/BDR Election, ABR Type-3 & OSPFv3 Types 1/2/3/8/9 LSAs | [DualStack-OSPF-basic-config/README.md](./regional%20labs/DualStack-OSPF-basic-config/README.md) |
 
 ## Repository Layout
 
@@ -53,6 +54,12 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── 3.1-EVPN-L3VPNv4-over-MPLS.topo
     │   └── p1.cfg .. pe4.cfg (+ eNSP device folders)
+    ├── DualStack-OSPF-basic-config/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── DualStack-OSPF-basic-config.topo
+    │   └── r1.cfg .. r5.cfg (+ eNSP device folders)
     ├── inter-as-vpn-optA/
     │   ├── README.md
     │   ├── topology.svg
