@@ -25,6 +25,7 @@ Each lab directory contains:
 | **Dual-Stack OSPF** | Dual-Stack Multi-Area OSPF (v2 + v3) | 5 × AR + SW1 (VRP 5), Parallel OSPFv2 & OSPFv3 across Areas 1/0/2, Area 0 Broadcast MA DR/BDR Election, ABR Type-3 & OSPFv3 Types 1/2/3/8/9 LSAs | [DualStack-OSPF-basic-config/README.md](./regional%20labs/DualStack-OSPF-basic-config/README.md) |
 | **Dual-Stack IS-IS** | Dual-Stack IS-IS Multi-Topology (MT) | 4 × AR (VRP 5), IS-IS Level-2 (`Area 49.0001`), Multi-Topology (`ipv6 enable topology ipv6`, MT-ID 0 & 2), Independent IPv4/IPv6 SPF & Cost Steering (`isis cost` vs. `isis ipv6 cost`) | [DualStack-ISIS-basic-config/README.md](./regional%20labs/DualStack-ISIS-basic-config/README.md) |
 | **Dual-Stack BGP** | Dual-Stack EBGP (IPv4 + BGP4+ IPv6) | 2 × AR (VRP 5), Inter-AS EBGP (`AS 65001` ↔ `AS 65002`), Native IPv4 & IPv6 `ipv6-family unicast` Peering (`MP_REACH_NLRI`), `/32` & `/128` Loopback Exchange | [DualStack-BGP-basic-config/README.md](./regional%20labs/DualStack-BGP-basic-config/README.md) |
+| **Static VXLAN (L2)** | Static L2 VXLAN (Same-Subnet BD 10) | 2 × CE12800 (VRP 8) + 3 × PC, L3 Underlay (`undo portswitch`), `BD 10` ↔ `VNI 10000`, `Nve1` Head-End Peer-List Replication, L2 Sub-Interfaces (`mode l2`, `encapsulation untag`) | [Static-VXLAN-basic-config-L2/README.md](./regional%20labs/Static-VXLAN-basic-config-L2/README.md) |
 
 ## Repository Layout
 
@@ -111,12 +112,18 @@ Each lab directory contains:
     │   ├── diagram.png
     │   ├── L2-evpn.topo
     │   └── ce1.cfg .. pe3.cfg (+ eNSP device folders)
-    └── L3-evpn/
+    ├── L3-evpn/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── L3-evpn.topo
+    │   └── ce1.cfg .. pe2.cfg (+ eNSP device folders)
+    └── Static-VXLAN-basic-config-L2/
         ├── README.md
         ├── topology.svg
         ├── diagram.png
-        ├── L3-evpn.topo
-        └── ce1.cfg .. pe2.cfg (+ eNSP device folders)
+        ├── Static-VXLAN-basic-config-L2.topo
+        └── sw1.cfg .. sw2.cfg (+ eNSP device folders)
 ```
 
 > **Note:** Official Huawei study guide PDFs are kept locally in `PDFs/` and excluded via `.gitignore`.
