@@ -18,6 +18,7 @@ Each lab directory contains:
 | **4.1** | Pure-IPv6 Multi-Protocol Routing | 6 × AR (VRP 5, zero IPv4), OSPFv3 Area 0 (`instance 1`), IPv6-Only IS-IS L2 MT (P2P), Mutual OSPFv3 ↔ IS-IS Redistribution, BGP4+ RR (`next-hop-local`) & Multihop EBGP4+ | [4.1-IPv6-routing/README.md](./regional%20labs/4.1-IPv6-routing/README.md) |
 | **5.1** | Static L2 VXLAN Campus Fabric | 3 × CE12800 + 2 × S5700 + 2 × PC, OSPF Area 0 Underlay (`Vlanif12`/`23`), VXLAN-Free Spine (`Border`), Direct Static VXLAN (`BD 10` ↔ `VNI 10000`), Tagged Access (`VLAN 100` → `GE1/0/9.100 mode l2`) | [5.1-L2-static-VXLAN/README.md](./regional%20labs/5.1-L2-static-VXLAN/README.md) |
 | **5.2** | Centralized VXLAN L3 Gateway | 3 × CE12800 + 2 × S5700 + 2 × PC, OSPF Area 0 Underlay, Centralized L3 GW on `Border` (`Vbdif10`/`Vbdif20`), Static VXLAN (`VNI 10000`/`20000`), Tagged Access (`VLAN 100`/`200`) | [5.2-L3-centralized-VXLAN-GW/README.md](./regional%20labs/5.2-L3-centralized-VXLAN-GW/README.md) |
+| **5.3** | Distributed VXLAN Gateway (BGP EVPN) | 3 × CE12800 + 2 × S5700 + 2 × PC, OSPF Area 0 Underlay, VXLAN/BGP-Free Spine (`Border`), IBGP EVPN (`AS 100`, `advertise irb`), Dynamic VXLAN (`L2VNI 10000`/`20000` + `L3VNI 1020`), Anycast `Vbdif10`/`20` | [5.3-L3-distributed-VXLAN-GW/README.md](./regional%20labs/5.3-L3-distributed-VXLAN-GW/README.md) |
 | **Inter-AS Opt A** | Inter-AS MPLS L3VPN (Option A) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP VPNv4, Back-to-Back VRF (`vpna`), Independent RD/RT per AS (`1:1` / `2:2`), PE-CE & ASBR-ASBR EBGP | [inter-as-vpn-optA/README.md](./regional%20labs/inter-as-vpn-optA/README.md) |
 | **Inter-AS Opt B** | Inter-AS MPLS L3VPN (Option B) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), MP-IBGP & MP-EBGP VPNv4, VRF-Free ASBR Label Swapping (`undo policy vpn-target`, `apply-label per-nexthop`), Matched RT (`1:1`) | [inter-as-vpn-optB/README.md](./regional%20labs/inter-as-vpn-optB/README.md) |
 | **Inter-AS Opt C (Sol. 1)** | Inter-AS MPLS L3VPN (Option C · Sol. 1) | Multi-AS OSPF + MPLS LDP (BGP-Free Core), RFC 3107 BGP-LU (`label-route-capability`, `policy1`/`policy2`), Direct Multihop MP-EBGP VPNv4 (`PE1` ↔ `PE2`), 3-Label Stack | [inter-as-vpn-optC-solution1/README.md](./regional%20labs/inter-as-vpn-optC-solution1/README.md) |
@@ -78,6 +79,12 @@ Each lab directory contains:
     │   ├── topology.svg
     │   ├── diagram.png
     │   ├── 5.2-L3-centralized-VXLAN-GW.topo
+    │   └── acc_1.cfg .. edge_2.cfg (+ eNSP device folders)
+    ├── 5.3-L3-distributed-VXLAN-GW/
+    │   ├── README.md
+    │   ├── topology.svg
+    │   ├── diagram.png
+    │   ├── 5.3-L3-distributed-VXLAN-GW.topo
     │   └── acc_1.cfg .. edge_2.cfg (+ eNSP device folders)
     ├── DualStack-BGP-basic-config/
     │   ├── README.md

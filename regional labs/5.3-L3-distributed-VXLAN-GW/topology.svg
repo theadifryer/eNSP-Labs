@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0d9488"/>
+    </marker>
+    <!-- CE12800 Distributed L3/L2 VTEP Icon -->
+    <g id="dist-gw-icon">
+      <rect x="-34" y="-15" width="68" height="30" rx="6" fill="#7c3aed" stroke="#5b21b6" stroke-width="1.3"/>
+      <rect x="-34" y="-15" width="68" height="8" rx="5" fill="#a78bfa"/>
+      <path d="M-17,-2 L9,-2 M5,-5 L10,-2 L5,1 M17,6 L-9,6 M-5,3 L-10,6 L-5,9" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="13" text-anchor="middle" fill="#ede9fe" font-size="7.1" font-weight="700">EVPN GW</text>
+    </g>
+    <!-- CE12800 VXLAN-Free Spine Icon -->
+    <g id="spine-icon">
+      <rect x="-32" y="-14" width="64" height="28" rx="6" fill="#0f766e" stroke="#115e59" stroke-width="1.3"/>
+      <rect x="-32" y="-14" width="64" height="8" rx="5" fill="#2dd4bf"/>
+      <path d="M-16,-2 L8,-2 M4,-5 L9,-2 L4,1 M16,6 L-8,6 M-4,3 L-9,6 L-4,9" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="12.5" text-anchor="middle" fill="#ccfbf1" font-size="7.1" font-weight="700">IP Spine</text>
+    </g>
+    <!-- S5700 Access Switch Icon -->
+    <g id="acc-icon">
+      <rect x="-28" y="-12" width="56" height="24" rx="5" fill="#475569" stroke="#334155" stroke-width="1.2"/>
+      <rect x="-28" y="-12" width="56" height="7" rx="4" fill="#94a3b8"/>
+      <path d="M-14,-1 L7,-1 M3,-4 L8,-1 L3,2 M14,5 L-7,5 M-3,2 L-8,5 L-3,8" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="10.5" text-anchor="middle" fill="#e2e8f0" font-size="6.8" font-weight="700">S5700</text>
+    </g>
+    <!-- PC Host Icon -->
+    <g id="pc-icon">
+      <rect x="-20" y="-14" width="40" height="24" rx="3.5" fill="#334155" stroke="#1e293b" stroke-width="1.2"/>
+      <rect x="-16" y="-10" width="32" height="16" rx="2" fill="#38bdf8"/>
+      <rect x="-5" y="10" width="10" height="4" fill="#475569"/>
+      <rect x="-12" y="14" width="24" height="3" rx="1.5" fill="#334155"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="58" fill="url(#headerGrad)"/>
+  <text x="28" y="35" fill="#ffffff" font-size="18.2" font-weight="700">Lab 5.3 — Distributed VXLAN Gateway with BGP EVPN Symmetric IRB</text>
+  <text x="1252" y="35" text-anchor="end" fill="#94a3b8" font-size="11.2" font-weight="500">eNSP · 3 × CE12800 + 2 × S5700 · BGP EVPN AS 100 · L2VNI 10000/20000 · L3VNI 1020</text>
+
+  <!-- Top VXLAN-Free Spine Zone (Border) -->
+  <rect x="356" y="70" width="568" height="96" rx="12" fill="#f0fdfa" fill-opacity="0.82" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="372" y="80" width="210" height="22" rx="5" fill="#0f766e"/>
+  <text x="477" y="95" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">VXLAN-Free &amp; BGP-Free Spine</text>
+
+  <!-- Left Distributed Gateway Pod (Edge_1 + ACC_1 + PC1) -->
+  <rect x="28" y="188" width="466" height="308" rx="12" fill="#eff6ff" fill-opacity="0.72" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="44" y="198" width="268" height="22" rx="5" fill="#1d4ed8"/>
+  <text x="178" y="213" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">Pod 1 · Distributed GW (Edge_1 · V100)</text>
+
+  <!-- Right Distributed Gateway Pod (Edge_2 + ACC_2 + PC2) -->
+  <rect x="786" y="188" width="466" height="308" rx="12" fill="#f0fdf4" fill-opacity="0.72" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="954" y="198" width="282" height="22" rx="5" fill="#15803d"/>
+  <text x="1095" y="213" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">Pod 2 · Distributed GW (Edge_2 · V100 + V200)</text>
+
+  <!-- Underlay Physical Links (OSPF Area 0 via Vlanif12 / Vlanif23) -->
+  <line x1="608" y1="138" x2="416" y2="252" stroke="#be123c" stroke-width="3.2"/>
+  <line x1="672" y1="138" x2="864" y2="252" stroke="#be123c" stroke-width="3.2"/>
+
+  <!-- Direct Overlay BGP EVPN + Dynamic VXLAN Tunnel between Edge_1 and Edge_2 -->
+  <path d="M 454 268 Q 640 318 826 268" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="7 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+
+  <!-- Pod 1 Vertical Links -->
+  <line x1="416" y1="274" x2="416" y2="358" stroke="#2563eb" stroke-width="3"/>
+  <line x1="416" y1="384" x2="416" y2="440" stroke="#2563eb" stroke-width="2.6"/>
+
+  <!-- Pod 2 Vertical Links -->
+  <line x1="864" y1="274" x2="864" y2="358" stroke="#15803d" stroke-width="3"/>
+  <line x1="864" y1="384" x2="864" y2="440" stroke="#15803d" stroke-width="2.6"/>
+
+  <!-- Center OSPF Underlay Pill -->
+  <rect x="530" y="182" width="220" height="58" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="640" y="198" text-anchor="middle" fill="#be123c" font-size="9.3" font-weight="700">OSPF Area 0 Underlay (SVIs)</text>
+  <text x="640" y="213" text-anchor="middle" fill="#334155" font-size="8.6">Vlanif12: 10.0.12.0/24 (.1 ↔ .2)</text>
+  <text x="640" y="227" text-anchor="middle" fill="#334155" font-size="8.6">Vlanif23: 10.0.23.0/24 (.1 ↔ .2)</text>
+
+  <!-- Center Direct BGP EVPN & Dynamic VXLAN Overlay Pill -->
+  <rect x="512" y="302" width="256" height="90" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="640" y="319" text-anchor="middle" fill="#5b21b6" font-size="9.6" font-weight="700">Direct IBGP EVPN (AS 100 · Lo0 ↔ Lo0)</text>
+  <text x="640" y="334" text-anchor="middle" fill="#334155" font-size="8.7">10.0.1.1 ↔ 10.0.3.3 · advertise irb + l2vpn evpn</text>
+  <text x="640" y="349" text-anchor="middle" fill="#1d4ed8" font-size="8.6" font-weight="700">L2VNI 10000 (BD 10 · RT 213:10)</text>
+  <text x="640" y="363" text-anchor="middle" fill="#15803d" font-size="8.6" font-weight="700">L2VNI 20000 (BD 20 · RT 213:20)</text>
+  <text x="640" y="378" text-anchor="middle" fill="#7c3aed" font-size="8.7" font-weight="700">L3VNI 1020 (Symmetric IRB · RT 313:12)</text>
+
+  <!-- Underlay Port Labels -->
+  <text x="546" y="176" text-anchor="end" fill="#334155" font-size="8.4" font-weight="600">GE1/0/9 (V12)</text>
+  <text x="734" y="176" fill="#334155" font-size="8.4" font-weight="600">GE1/0/8 (V23)</text>
+  <text x="456" y="242" fill="#334155" font-size="8.4" font-weight="600">GE1/0/0</text>
+  <text x="824" y="242" text-anchor="end" fill="#334155" font-size="8.4" font-weight="600">GE1/0/0</text>
+
+  <!-- Pod Vertical Port Pills -->
+  <rect x="342" y="302" width="148" height="22" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="416" y="316" text-anchor="middle" fill="#1d4ed8" font-size="8.3" font-weight="700">GE1/0/9.100 ↔ GE0/0/1</text>
+
+  <rect x="780" y="300" width="168" height="26" rx="5" fill="#ffffff" stroke="#86efac" stroke-width="1.1"/>
+  <text x="864" y="312" text-anchor="middle" fill="#15803d" font-size="8.1" font-weight="700">GE1/0/9.100 &amp; .200 ↔ GE0/0/1</text>
+  <text x="864" y="322" text-anchor="middle" fill="#475569" font-size="7.6">BD 10 (V100) + BD 20 (V200)</text>
+
+  <text x="424" y="410" fill="#334155" font-size="8.4" font-weight="600">GE0/0/24 (Access V100)</text>
+  <text x="856" y="410" text-anchor="end" fill="#334155" font-size="8.4" font-weight="600">GE0/0/24 (Access V200)</text>
+
+  <!-- Border (VXLAN-Free Spine) Node & Card -->
+  <g transform="translate(640, 126)" filter="url(#shadow)">
+    <use href="#spine-icon"/>
+    <text x="0" y="-21" text-anchor="middle" fill="#0f172a" font-size="13.2" font-weight="700">Border</text>
+  </g>
+  <rect x="698" y="78" width="212" height="80" rx="7" fill="#ffffff" stroke="#5eead4" stroke-width="1.3"/>
+  <text x="708" y="93" fill="#0f766e" font-size="9.3" font-weight="700">Border · IP Transit Spine (CE12800)</text>
+  <text x="708" y="107" fill="#0f172a" font-size="8.8" font-weight="700">Lo0 / OSPF RID: 10.0.2.2/32</text>
+  <text x="708" y="121" fill="#334155" font-size="8.4">Vlanif12 (.2) · Vlanif23 (.2)</text>
+  <text x="708" y="135" fill="#334155" font-size="8.4">OSPF Area 0 only (no VXLAN/BGP)</text>
+  <text x="708" y="149" fill="#0f766e" font-size="8.2" font-weight="600">Forwards UDP 4789 between Edges</text>
+
+  <!-- Edge_1 Node & Card -->
+  <g transform="translate(416, 258)" filter="url(#shadow)">
+    <use href="#dist-gw-icon"/>
+    <text x="0" y="-21" text-anchor="middle" fill="#0f172a" font-size="13.2" font-weight="700">Edge_1</text>
+  </g>
+  <rect x="44" y="228" width="290" height="108" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="54" y="242" fill="#1d4ed8" font-size="9.4" font-weight="700">Edge_1 · Distributed L2/L3 GW (CE12800)</text>
+  <text x="54" y="256" fill="#0f172a" font-size="8.8" font-weight="700">Lo0 / Nve1 / RID: 10.0.1.1/32</text>
+  <text x="54" y="270" fill="#7c3aed" font-size="8.5" font-weight="700">VRF Edge_1_VPN_10_20 · L3VNI 1020 (RD 31:12)</text>
+  <text x="54" y="284" fill="#334155" font-size="8.4">Vbdif10: .100.254/24 (MAC 0200-0000-0010)</text>
+  <text x="54" y="298" fill="#334155" font-size="8.4">Vbdif20: .200.254/24 (MAC 0200-0000-0020)</text>
+  <text x="54" y="312" fill="#334155" font-size="8.4">BD 10 (RD 21:10) · BD 20 (RD 21:20)</text>
+  <text x="54" y="326" fill="#1d4ed8" font-size="8.2" font-weight="600">arp collect host enable · Nve1 protocol bgp</text>
+
+  <!-- ACC_1 Node & Card -->
+  <g transform="translate(416, 372)" filter="url(#shadow)">
+    <use href="#acc-icon"/>
+    <text x="-44" y="4" text-anchor="end" fill="#0f172a" font-size="11.8" font-weight="700">ACC_1</text>
+  </g>
+  <rect x="44" y="346" width="290" height="60" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="54" y="362" fill="#334155" font-size="9.3" font-weight="700">ACC_1 · Pod 1 Access (S5700)</text>
+  <text x="54" y="377" fill="#334155" font-size="8.6">GE0/0/1: trunk allow-pass vlan 100 200</text>
+  <text x="54" y="392" fill="#334155" font-size="8.6">GE0/0/24: access default vlan 100</text>
+
+  <!-- PC1 Node & Card -->
+  <g transform="translate(416, 454)" filter="url(#shadow)">
+    <use href="#pc-icon"/>
+    <text x="0" y="30" text-anchor="middle" fill="#0f172a" font-size="11.8" font-weight="700">PC1</text>
+  </g>
+  <rect x="44" y="418" width="290" height="62" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="54" y="434" fill="#1d4ed8" font-size="9.3" font-weight="700">PC1 · Subnet 100 (BD 10 / VNI 10000)</text>
+  <text x="54" y="449" fill="#0f172a" font-size="8.9" font-weight="700">IP: 192.168.100.1/24 · GW: .100.254</text>
+  <text x="54" y="464" fill="#475569" font-size="8.5">MAC: 5489-98c9-5d4c · Local GW = Edge_1</text>
+
+  <!-- Edge_2 Node & Card -->
+  <g transform="translate(864, 258)" filter="url(#shadow)">
+    <use href="#dist-gw-icon"/>
+    <text x="0" y="-21" text-anchor="middle" fill="#0f172a" font-size="13.2" font-weight="700">Edge_2</text>
+  </g>
+  <rect x="946" y="228" width="290" height="108" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="956" y="242" fill="#15803d" font-size="9.4" font-weight="700">Edge_2 · Distributed L2/L3 GW (CE12800)</text>
+  <text x="956" y="256" fill="#0f172a" font-size="8.8" font-weight="700">Lo0 / Nve1 / RID: 10.0.3.3/32</text>
+  <text x="956" y="270" fill="#7c3aed" font-size="8.5" font-weight="700">VRF Edge_2_VPN_10_20 · L3VNI 1020 (RD 33:12)</text>
+  <text x="956" y="284" fill="#334155" font-size="8.4">Vbdif10: .100.254/24 (MAC 0200-0000-0010)</text>
+  <text x="956" y="298" fill="#334155" font-size="8.4">Vbdif20: .200.254/24 (MAC 0200-0000-0020)</text>
+  <text x="956" y="312" fill="#334155" font-size="8.4">BD 10 (RD 23:10) · BD 20 (RD 23:20)</text>
+  <text x="956" y="326" fill="#15803d" font-size="8.2" font-weight="600">arp collect host enable · Nve1 protocol bgp</text>
+
+  <!-- ACC_2 Node & Card (with Vlanif100 simulated host!) -->
+  <g transform="translate(864, 372)" filter="url(#shadow)">
+    <use href="#acc-icon"/>
+    <text x="44" y="4" text-anchor="start" fill="#0f172a" font-size="11.8" font-weight="700">ACC_2</text>
+  </g>
+  <rect x="946" y="346" width="290" height="64" rx="7" fill="#ffffff" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="956" y="361" fill="#b45309" font-size="9.2" font-weight="700">ACC_2 · Pod 2 Access + V100 Sim Host (S5700)</text>
+  <text x="956" y="375" fill="#0f172a" font-size="8.6" font-weight="700">Vlanif100: 192.168.100.2/24 (0.0.0.0/0→.100.254)</text>
+  <text x="956" y="389" fill="#334155" font-size="8.4">GE0/0/1: trunk V100,200 · GE0/0/24: access V200</text>
+  <text x="956" y="402" fill="#b45309" font-size="8.1">Tests L2 VXLAN (PC1↔ACC_2) &amp; Local L3 (ACC_2↔PC2)</text>
+
+  <!-- PC2 Node & Card -->
+  <g transform="translate(864, 454)" filter="url(#shadow)">
+    <use href="#pc-icon"/>
+    <text x="0" y="30" text-anchor="middle" fill="#0f172a" font-size="11.8" font-weight="700">PC2</text>
+  </g>
+  <rect x="946" y="418" width="290" height="62" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="956" y="434" fill="#15803d" font-size="9.3" font-weight="700">PC2 · Subnet 200 (BD 20 / VNI 20000)</text>
+  <text x="956" y="449" fill="#0f172a" font-size="8.9" font-weight="700">IP: 192.168.200.2/24 · GW: .200.254</text>
+  <text x="956" y="464" fill="#475569" font-size="8.5">MAC: 5489-9855-5436 · Local GW = Edge_2</text>
+
+  <!-- Bottom Summary Panel: Distributed EVPN Forwarding & CE12800 Traps -->
+  <rect x="28" y="512" width="1224" height="174" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="512" width="1224" height="26" rx="12" fill="#0f172a"/>
+  <rect x="28" y="526" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="530" text-anchor="middle" fill="#ffffff" font-size="11.3" font-weight="700">Lab 5.3 BGP EVPN Control Plane &amp; Data Plane Forwarding Walk (Intra-Subnet L2VNI vs. Inter-Subnet L3VNI)</text>
+
+  <rect x="44" y="550" width="286" height="124" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="567" fill="#1d4ed8" font-size="10.1" font-weight="700">1. BGP EVPN Route Exchange (Type 2 &amp; 3)</text>
+  <text x="56" y="584" fill="#334155" font-size="8.9">• Type 3 (IMET) builds dynamic VXLAN tunnel</text>
+  <text x="56" y="598" fill="#334155" font-size="8.9">  10.0.1.1 ↔ 10.0.3.3 &amp; BUM head-end list</text>
+  <text x="56" y="613" fill="#334155" font-size="8.9">• arp collect host + advertise irb turns local</text>
+  <text x="56" y="627" fill="#334155" font-size="8.9">  ARP into Type 2 IRB (/32 + MAC + L3VNI 1020)</text>
+  <text x="56" y="642" fill="#334155" font-size="8.9">• RT 313:12 imports /32 into remote VRF table</text>
+  <text x="56" y="663" fill="#1d4ed8" font-size="8.5" font-weight="600">Border runs OSPF only — zero BGP or VXLAN</text>
+
+  <rect x="346" y="550" width="286" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="358" y="567" fill="#15803d" font-size="10.1" font-weight="700">2. Intra-Subnet L2 (PC1 ↔ ACC_2 .100.2)</text>
+  <text x="358" y="584" fill="#334155" font-size="8.9">• Same subnet (192.168.100.0/24 → BD 10)</text>
+  <text x="358" y="598" fill="#334155" font-size="8.9">• Edge_1 bridges in BD 10 → L2VNI 10000</text>
+  <rect x="358" y="610" width="262" height="22" rx="4" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+  <text x="489" y="625" text-anchor="middle" fill="#14532d" font-size="8.4" font-weight="700">[ IP 10.0.1.1→10.0.3.3 | L2VNI 10000 | L2 | IP ]</text>
+  <text x="358" y="647" fill="#334155" font-size="8.9">• Edge_2 decaps → GE1/0/9.100 → ACC_2 V100</text>
+  <text x="358" y="663" fill="#15803d" font-size="8.5" font-weight="600">Pure L2 VXLAN bridging (no Vbdif L3 routing)</text>
+
+  <rect x="648" y="550" width="286" height="124" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="660" y="567" fill="#6d28d9" font-size="10.1" font-weight="700">3. Inter-Subnet L3 (PC1 ↔ PC2 · Sym IRB)</text>
+  <text x="660" y="584" fill="#334155" font-size="8.9">• Edge_1 routes Vbdif10 → VRF /32 (192.168.200.2)</text>
+  <text x="660" y="598" fill="#334155" font-size="8.9">• Encaps with L3VNI 1020 &amp; Edge_2 Router MAC:</text>
+  <rect x="660" y="610" width="262" height="22" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1"/>
+  <text x="791" y="625" text-anchor="middle" fill="#4c1d95" font-size="8.4" font-weight="700">[ IP 10.0.1.1→10.0.3.3 | L3VNI 1020 | L2 | IP ]</text>
+  <text x="660" y="647" fill="#334155" font-size="8.9">• Edge_2 routes in VRF → Vbdif20 → PC2</text>
+  <text x="660" y="663" fill="#6d28d9" font-size="8.5" font-weight="600">ACC_2 ↔ PC2 routes locally on Edge_2 (0 hops!)</text>
+
+  <rect x="950" y="550" width="286" height="124" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="962" y="567" fill="#b45309" font-size="10.1" font-weight="700">4. CE12800 (VRP8) Fixes &amp; Exam Traps</text>
+  <text x="962" y="584" fill="#334155" font-size="8.9">• VRRP MAC 0000-5e00-0110 blocked on CE12800</text>
+  <text x="962" y="598" fill="#334155" font-size="8.9">  → used 0200-0000-0010 / 0020 on both Edges</text>
+  <text x="962" y="613" fill="#334155" font-size="8.9">• BD-inline evpn (after evpn-overlay enable)</text>
+  <text x="962" y="627" fill="#334155" font-size="8.9">  replaces S-series evpn vpn-instance bd-mode</text>
+  <text x="962" y="642" fill="#334155" font-size="8.9">• Fixed missing GE1/0/9.100 mode l2 on Edge_2</text>
+  <text x="962" y="663" fill="#b45309" font-size="8.5" font-weight="600">HCIE Lab Guide Ch. 5.3 (p. 133–155) Complete</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="48" y1="723" x2="78" y2="723" stroke="#be123c" stroke-width="3.2"/>
+  <text x="86" y="727" fill="#334155" font-size="10.2" font-weight="600">OSPF Area 0 Underlay</text>
+
+  <line x1="230" y1="723" x2="260" y2="723" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="7 4"/>
+  <text x="268" y="727" fill="#334155" font-size="10.2" font-weight="600">BGP EVPN + Dynamic VXLAN (L2VNI / L3VNI)</text>
+
+  <rect x="520" y="716" width="14" height="14" rx="3" fill="#0f766e"/>
+  <text x="540" y="727" fill="#334155" font-size="10.2" font-weight="600">VXLAN-Free Spine</text>
+
+  <rect x="668" y="716" width="14" height="14" rx="3" fill="#7c3aed"/>
+  <text x="688" y="727" fill="#334155" font-size="10.2" font-weight="600">Distributed EVPN GW</text>
+
+  <rect x="838" y="716" width="14" height="14" rx="3" fill="#475569"/>
+  <text x="858" y="727" fill="#334155" font-size="10.2" font-weight="600">Access (S5700)</text>
+
+  <rect x="974" y="716" width="14" height="14" rx="3" fill="#334155"/>
+  <text x="994" y="727" fill="#334155" font-size="10.2" font-weight="600">Host (.100.1 / .100.2 / .200.2)</text>
+</svg>
