@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0d9488"/>
+    </marker>
+    <!-- CE12800 Leaf VTEP Icon -->
+    <g id="leaf-icon">
+      <rect x="-32" y="-15" width="64" height="30" rx="6" fill="#0284c7" stroke="#0369a1" stroke-width="1.3"/>
+      <rect x="-32" y="-15" width="64" height="9" rx="5" fill="#38bdf8"/>
+      <path d="M-16,-2 L8,-2 M4,-5 L9,-2 L4,1 M16,6 L-8,6 M-4,3 L-9,6 L-4,9" stroke="#ffffff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="13" text-anchor="middle" fill="#e0f2fe" font-size="7.5" font-weight="700">CE12800</text>
+    </g>
+    <!-- CE12800 Centralized L3 GW Icon (SW3) -->
+    <g id="gw-icon">
+      <rect x="-34" y="-16" width="68" height="32" rx="6" fill="#7c3aed" stroke="#6d28d9" stroke-width="1.3"/>
+      <rect x="-34" y="-16" width="68" height="9" rx="5" fill="#a78bfa"/>
+      <path d="M-17,-2 L9,-2 M5,-5 L10,-2 L5,1 M17,6 L-9,6 M-5,3 L-10,6 L-5,9" stroke="#ffffff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="13.5" text-anchor="middle" fill="#ede9fe" font-size="7.5" font-weight="700">L3 GW</text>
+    </g>
+    <!-- PC Host Icon -->
+    <g id="pc-icon">
+      <rect x="-22" y="-16" width="44" height="28" rx="4" fill="#334155" stroke="#1e293b" stroke-width="1.2"/>
+      <rect x="-18" y="-12" width="36" height="20" rx="2" fill="#38bdf8"/>
+      <rect x="-6" y="12" width="12" height="5" fill="#475569"/>
+      <rect x="-14" y="17" width="28" height="3" rx="1.5" fill="#334155"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="58" fill="url(#headerGrad)"/>
+  <text x="28" y="35" fill="#ffffff" font-size="19.5" font-weight="700">Static L3 VXLAN — Centralized Gateway (Vbdif100 ↔ Vbdif200)</text>
+  <text x="1252" y="35" text-anchor="end" fill="#94a3b8" font-size="12.2" font-weight="500">eNSP · 3 × CE12800 (VRP V200R005C10) + 2 × PC · OSPF Area 0 Underlay · Static Nve1</text>
+
+  <!-- Top Centralized L3 Gateway Zone (SW3) -->
+  <rect x="348" y="74" width="584" height="122" rx="14" fill="#faf5ff" fill-opacity="0.82" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="364" y="84" width="218" height="24" rx="5" fill="#6d28d9"/>
+  <text x="473" y="100" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">Centralized L3 VXLAN Gateway (SW3)</text>
+
+  <!-- Left L2 VTEP Zone (SW1 / BD 100) -->
+  <rect x="32" y="232" width="490" height="260" rx="14" fill="#eff6ff" fill-opacity="0.70" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="48" y="242" width="230" height="24" rx="5" fill="#1d4ed8"/>
+  <text x="163" y="258" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">L2 VTEP 1 (SW1) · BD 100 / VNI 10000</text>
+
+  <!-- Right L2 VTEP Zone (SW2 / BD 200) -->
+  <rect x="758" y="232" width="490" height="260" rx="14" fill="#f0fdf4" fill-opacity="0.70" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <rect x="1002" y="242" width="230" height="24" rx="5" fill="#15803d"/>
+  <text x="1117" y="258" text-anchor="middle" fill="#ffffff" font-size="10.8" font-weight="700">L2 VTEP 2 (SW2) · BD 200 / VNI 20000</text>
+
+  <!-- Underlay Physical Links (OSPF Area 0) -->
+  <!-- SW3 <-> SW1 -->
+  <line x1="606" y1="164" x2="438" y2="296" stroke="#be123c" stroke-width="3.2"/>
+  <!-- SW3 <-> SW2 -->
+  <line x1="674" y1="164" x2="842" y2="296" stroke="#be123c" stroke-width="3.2"/>
+
+  <!-- VXLAN Tunnel Overlay Arcs -->
+  <!-- VNI 10000: SW1 (1.1.1.1) <-> SW3 (3.3.3.3) -->
+  <path d="M 412 276 Q 486 196 594 150" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="6 4" marker-start="url(#arrowPurple)" marker-end="url(#arrowPurple)"/>
+  <!-- VNI 20000: SW3 (3.3.3.3) <-> SW2 (2.2.2.2) -->
+  <path d="M 686 150 Q 794 196 868 276" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-dasharray="6 4" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+
+  <!-- Host Links -->
+  <!-- SW1 -> PC1 -->
+  <line x1="438" y1="316" x2="438" y2="418" stroke="#2563eb" stroke-width="3"/>
+  <!-- SW2 -> PC2 -->
+  <line x1="842" y1="316" x2="842" y2="418" stroke="#15803d" stroke-width="3"/>
+
+  <!-- VXLAN & Underlay Pills -->
+  <!-- Left VNI 10000 Badge -->
+  <rect x="250" y="192" width="186" height="34" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="343" y="206" text-anchor="middle" fill="#4c1d95" font-size="9.2" font-weight="700">VXLAN Tunnel · VNI 10000</text>
+  <text x="343" y="220" text-anchor="middle" fill="#6d28d9" font-size="8.7" font-weight="600">1.1.1.1 ↔ 3.3.3.3 (BD 100)</text>
+
+  <!-- Right VNI 20000 Badge -->
+  <rect x="844" y="192" width="186" height="34" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="937" y="206" text-anchor="middle" fill="#0f766e" font-size="9.2" font-weight="700">VXLAN Tunnel · VNI 20000</text>
+  <text x="937" y="220" text-anchor="middle" fill="#0d9488" font-size="8.7" font-weight="600">3.3.3.3 ↔ 2.2.2.2 (BD 200)</text>
+
+  <!-- Center OSPF Underlay Pill -->
+  <rect x="546" y="242" width="188" height="58" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.3" filter="url(#shadow)"/>
+  <text x="640" y="259" text-anchor="middle" fill="#be123c" font-size="9.5" font-weight="700">OSPF Area 0 IP Underlay</text>
+  <text x="640" y="274" text-anchor="middle" fill="#334155" font-size="8.9">SW3–SW1: 10.0.0.0/30 (.1 ↔ .2)</text>
+  <text x="640" y="288" text-anchor="middle" fill="#334155" font-size="8.9">SW3–SW2: 10.0.0.4/30 (.5 ↔ .6)</text>
+
+  <!-- Underlay Port Labels -->
+  <text x="616" y="208" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE1/0/0 (.1)</text>
+  <text x="664" y="208" fill="#334155" font-size="8.7" font-weight="600">GE1/0/1 (.5)</text>
+  <text x="480" y="288" fill="#334155" font-size="8.7" font-weight="600">GE1/0/0 (.2)</text>
+  <text x="800" y="288" text-anchor="end" fill="#334155" font-size="8.7" font-weight="600">GE1/0/0 (.6)</text>
+
+  <!-- Access Port Labels -->
+  <rect x="372" y="346" width="132" height="22" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="438" y="361" text-anchor="middle" fill="#1d4ed8" font-size="8.8" font-weight="700">GE1/0/1.1 (untag · BD 100)</text>
+
+  <rect x="776" y="346" width="132" height="22" rx="5" fill="#ffffff" stroke="#86efac" stroke-width="1.1"/>
+  <text x="842" y="361" text-anchor="middle" fill="#15803d" font-size="8.8" font-weight="700">GE1/0/1.2 (untag · BD 200)</text>
+
+  <!-- SW3 (Centralized L3 Gateway) Node & Info Card -->
+  <g transform="translate(640, 148)" filter="url(#shadow)">
+    <use href="#gw-icon"/>
+    <text x="0" y="-23" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">SW3</text>
+  </g>
+  <rect x="702" y="82" width="218" height="94" rx="7" fill="#ffffff" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="712" y="97" fill="#6d28d9" font-size="9.5" font-weight="700">SW3 · Centralized Gateway (CE12800)</text>
+  <text x="712" y="111" fill="#0f172a" font-size="8.9" font-weight="700">Lo0 / Nve1 Src / RID: 3.3.3.3/32</text>
+  <text x="712" y="125" fill="#1d4ed8" font-size="8.8" font-weight="700">Vbdif100: 192.168.1.254/24 (BD 100)</text>
+  <text x="712" y="139" fill="#15803d" font-size="8.8" font-weight="700">Vbdif200: 192.168.2.254/24 (BD 200)</text>
+  <text x="712" y="153" fill="#334155" font-size="8.6">VNI 10000 → 1.1.1.1 · VNI 20000 → 2.2.2.2</text>
+  <text x="712" y="167" fill="#64748b" font-size="8.3">Performs ALL inter-subnet L3 routing</text>
+
+  <!-- SW1 Node & Info Card -->
+  <g transform="translate(438, 298)" filter="url(#shadow)">
+    <use href="#leaf-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">SW1</text>
+  </g>
+  <rect x="48" y="278" width="302" height="104" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="58" y="294" fill="#1d4ed8" font-size="9.8" font-weight="700">SW1 · L2 VTEP 1 (No L3 Gateway)</text>
+  <text x="58" y="309" fill="#0f172a" font-size="9.1" font-weight="700">Lo0 / Nve1 Src / RID: 1.1.1.1/32</text>
+  <text x="58" y="324" fill="#334155" font-size="8.8">GE1/0/0: undo portswitch · 10.0.0.2/30 (OSPF 1)</text>
+  <text x="58" y="338" fill="#6d28d9" font-size="8.8" font-weight="700">BD 100 → VNI 10000 · peer-list 3.3.3.3</text>
+  <text x="58" y="352" fill="#334155" font-size="8.8">GE1/0/1.1 mode l2 · encapsulation untag</text>
+  <text x="58" y="368" fill="#64748b" font-size="8.5">Pure L2 bridging into VNI 10000 (no Vbdif)</text>
+
+  <!-- SW2 Node & Info Card -->
+  <g transform="translate(842, 298)" filter="url(#shadow)">
+    <use href="#leaf-icon"/>
+    <text x="0" y="-22" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">SW2</text>
+  </g>
+  <rect x="930" y="278" width="302" height="104" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="940" y="294" fill="#15803d" font-size="9.8" font-weight="700">SW2 · L2 VTEP 2 (No L3 Gateway)</text>
+  <text x="940" y="309" fill="#0f172a" font-size="9.1" font-weight="700">Lo0 / Nve1 Src / RID: 2.2.2.2/32</text>
+  <text x="940" y="324" fill="#334155" font-size="8.8">GE1/0/0: undo portswitch · 10.0.0.6/30 (OSPF 1)</text>
+  <text x="940" y="338" fill="#0f766e" font-size="8.8" font-weight="700">BD 200 → VNI 20000 · peer-list 3.3.3.3</text>
+  <text x="940" y="352" fill="#334155" font-size="8.8">GE1/0/1.2 mode l2 · encapsulation untag</text>
+  <text x="940" y="368" fill="#64748b" font-size="8.5">Pure L2 bridging into VNI 20000 (no Vbdif)</text>
+
+  <!-- PC1 -->
+  <g transform="translate(438, 434)" filter="url(#shadow)">
+    <use href="#pc-icon"/>
+    <text x="0" y="34" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="700">PC1</text>
+  </g>
+  <rect x="48" y="402" width="302" height="72" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="58" y="419" fill="#1d4ed8" font-size="9.6" font-weight="700">PC1 · Subnet 1 (BD 100 / VNI 10000)</text>
+  <text x="58" y="435" fill="#0f172a" font-size="9.2" font-weight="700">IP: 192.168.1.10/24 · GW: 192.168.1.254</text>
+  <text x="58" y="450" fill="#475569" font-size="8.8">MAC: 5489-9830-66bf · Eth0/0/1 → SW1 GE1/0/1</text>
+  <text x="58" y="464" fill="#64748b" font-size="8.4">ARPs for SW3 Vbdif100 across VNI 10000</text>
+
+  <!-- PC2 -->
+  <g transform="translate(842, 434)" filter="url(#shadow)">
+    <use href="#pc-icon"/>
+    <text x="0" y="34" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="700">PC2</text>
+  </g>
+  <rect x="930" y="402" width="302" height="72" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="940" y="419" fill="#15803d" font-size="9.6" font-weight="700">PC2 · Subnet 2 (BD 200 / VNI 20000)</text>
+  <text x="940" y="435" fill="#0f172a" font-size="9.2" font-weight="700">IP: 192.168.2.10/24 · GW: 192.168.2.254</text>
+  <text x="940" y="450" fill="#475569" font-size="8.8">MAC: 5489-988f-3d72 · Eth0/0/1 → SW2 GE1/0/1</text>
+  <text x="940" y="464" fill="#64748b" font-size="8.4">ARPs for SW3 Vbdif200 across VNI 20000</text>
+
+  <!-- Bottom Summary Panel: Centralized L3 VXLAN Inter-Subnet Forwarding Walk -->
+  <rect x="28" y="512" width="1224" height="174" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="28" y="512" width="1224" height="26" rx="12" fill="#0f172a"/>
+  <rect x="28" y="526" width="1224" height="12" fill="#0f172a"/>
+  <text x="640" y="530" text-anchor="middle" fill="#ffffff" font-size="11.3" font-weight="700">Centralized L3 VXLAN Inter-Subnet Forwarding Walk (PC1 192.168.1.10 → PC2 192.168.2.10)</text>
+
+  <rect x="44" y="550" width="286" height="124" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="567" fill="#1d4ed8" font-size="10.2" font-weight="700">1. Ingress L2 VTEP (SW1)</text>
+  <text x="56" y="584" fill="#334155" font-size="9.1">• PC1 sends packet with Dst MAC = SW3</text>
+  <text x="56" y="598" fill="#334155" font-size="9.1">  Vbdif100, Dst IP = 192.168.2.10</text>
+  <text x="56" y="613" fill="#334155" font-size="9.1">• SW1 does pure L2 lookup in BD 100</text>
+  <text x="56" y="627" fill="#334155" font-size="9.1">• Encapsulates with VNI 10000:</text>
+  <rect x="56" y="636" width="262" height="22" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+  <text x="187" y="651" text-anchor="middle" fill="#1e3a8a" font-size="8.6" font-weight="700">[ IP 1.1.1.1→3.3.3.3 | VNI 10000 | L2 | IP ]</text>
+
+  <rect x="346" y="550" width="286" height="124" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="358" y="567" fill="#6d28d9" font-size="10.2" font-weight="700">2. Centralized L3 Routing (SW3)</text>
+  <text x="358" y="584" fill="#334155" font-size="9.1">• SW3 strips VNI 10000 → Dst MAC = Vbdif100</text>
+  <text x="358" y="598" fill="#334155" font-size="9.1">• Performs L3 IP lookup: 192.168.2.0/24 is</text>
+  <text x="358" y="612" fill="#334155" font-size="9.1">  direct on Vbdif200 (decrements TTL)</text>
+  <text x="358" y="627" fill="#334155" font-size="9.1">• Rewrites L2 MACs (Vbdif200 → PC2) &amp; re-encaps:</text>
+  <rect x="358" y="636" width="262" height="22" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="1"/>
+  <text x="489" y="651" text-anchor="middle" fill="#4c1d95" font-size="8.6" font-weight="700">[ IP 3.3.3.3→2.2.2.2 | VNI 20000 | L2 | IP ]</text>
+
+  <rect x="648" y="550" width="286" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="660" y="567" fill="#15803d" font-size="10.2" font-weight="700">3. Egress L2 VTEP (SW2)</text>
+  <text x="660" y="584" fill="#334155" font-size="9.1">• SW2 receives VNI 20000 from 3.3.3.3</text>
+  <text x="660" y="598" fill="#334155" font-size="9.1">• Strips Outer IP/UDP/VXLAN → maps to BD 200</text>
+  <text x="660" y="613" fill="#334155" font-size="9.1">• Performs L2 MAC lookup for PC2</text>
+  <text x="660" y="627" fill="#334155" font-size="9.1">  (5489-988f-3d72) → forwards out GE1/0/1.2</text>
+  <text x="660" y="643" fill="#334155" font-size="9.1">• Return traffic reverses: VNI 20000 → 10000</text>
+  <text x="660" y="663" fill="#15803d" font-size="8.6" font-weight="600">Verify: display arp &amp; display ip routing-table on SW3</text>
+
+  <rect x="950" y="550" width="286" height="124" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="962" y="567" fill="#b45309" font-size="10.2" font-weight="700">4. Centralized vs. Distributed GW</text>
+  <text x="962" y="584" fill="#334155" font-size="9.1">• Pro: Simple Leaf config (no Vbdif/BGP on</text>
+  <text x="962" y="598" fill="#334155" font-size="9.1">  SW1/SW2); centralized L3 policy on SW3</text>
+  <text x="962" y="613" fill="#be123c" font-size="9.1" font-weight="700">• Cons (HCIE Exam): Suboptimal path</text>
+  <text x="962" y="627" fill="#334155" font-size="9.1">  (tromboning even for two local subnets on</text>
+  <text x="962" y="641" fill="#334155" font-size="9.1">  same Leaf) + ARP/ND scale bottleneck on SW3</text>
+  <text x="962" y="663" fill="#b45309" font-size="8.6" font-weight="600">Solved by Distributed VXLAN GW (next lab!)</text>
+
+  <!-- Footer Legend -->
+  <rect x="28" y="700" width="1224" height="46" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <line x1="48" y1="723" x2="78" y2="723" stroke="#be123c" stroke-width="3.2"/>
+  <text x="86" y="727" fill="#334155" font-size="10.2" font-weight="600">OSPF Area 0 Underlay</text>
+
+  <line x1="232" y1="723" x2="262" y2="723" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <text x="270" y="727" fill="#334155" font-size="10.2" font-weight="600">VXLAN VNI 10000</text>
+
+  <line x1="396" y1="723" x2="426" y2="723" stroke="#0d9488" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <text x="434" y="727" fill="#334155" font-size="10.2" font-weight="600">VXLAN VNI 20000</text>
+
+  <rect x="562" y="716" width="14" height="14" rx="3" fill="#7c3aed"/>
+  <text x="582" y="727" fill="#334155" font-size="10.2" font-weight="600">Centralized L3 GW (SW3)</text>
+
+  <rect x="748" y="716" width="14" height="14" rx="3" fill="#0284c7"/>
+  <text x="768" y="727" fill="#334155" font-size="10.2" font-weight="600">L2 VTEP Leaf (SW1 / SW2)</text>
+
+  <rect x="946" y="716" width="14" height="14" rx="3" fill="#334155"/>
+  <text x="966" y="727" fill="#334155" font-size="10.2" font-weight="600">End Host (192.168.1.10 / 2.10)</text>
+</svg>
