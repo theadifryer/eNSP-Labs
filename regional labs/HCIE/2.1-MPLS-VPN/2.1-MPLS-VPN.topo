@@ -66,7 +66,7 @@
         <txttip left="509" top="338" right="566" bottom="355" content="AS65100" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
         <txttip left="509" top="359" right="551" bottom="376" content="IS-IS" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
         <txttip left="675" top="439" right="732" bottom="456" content="P2 = RR" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
-        <txttip left="104" top="404" right="176" bottom="436" content="Branch 1&#x0D;&#x0A;OSPF" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
-        <txttip left="908" top="407" right="980" bottom="439" content="Branch 2&#x0D;&#x0A;AS65003" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="104" top="404" right="168" bottom="436" content="Branch 1&#x0D;&#x0A;OSPF" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="908" top="407" right="972" bottom="439" content="Branch 2&#x0D;&#x0A;AS65003" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
     </txttips>
 </topo>
